@@ -1,0 +1,315 @@
+:root{
+  --navy:#0b1629;
+  --navy2:#132341;
+  --navy3:#1b3157;
+  --gold:#c9a66b;
+  --gold-light:#e6cc9c;
+  --gold-dark:#9d7b41;
+  --cream:#f7f5f0;
+  --ink:#131e31;
+  --muted:#5f6c80;
+  --line:#e5e8ef;
+  --white:#ffffff;
+  --green:#109856;
+  --blue:#1d63dc;
+  --red:#dc2626;
+  --shadow:0 18px 50px rgba(11,22,41,0.10);
+  --shadow-lg:0 24px 64px rgba(11,22,41,0.18);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{color:var(--ink);font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;line-height:1.6;overflow-x:hidden}
+body.rtl{direction:rtl}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
+
+/* Topbar & Sticky Luxury Header */
+.topbar{background:#070f1d;color:#cbd5e1;padding:9px 5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.35px;border-bottom:1px solid rgba(201,166,107,0.18);gap:12px;flex-wrap:wrap}
+.topbar-right{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.topbar-badge{color:var(--gold-light);font-weight:600}
+.sec-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(16,152,86,0.18);color:#6ee7b7;border:1px solid rgba(16,152,86,0.4);padding:2px 9px;border-radius:999px;font-size:11px;font-weight:700}
+.top-select{background:#112240;color:#fff;border:1px solid rgba(201,166,107,0.35);border-radius:6px;padding:3px 8px;font-size:11.5px;font-weight:700;cursor:pointer}
+.lang-btn{background:rgba(201,166,107,0.16);color:var(--gold-light);border:1px solid rgba(201,166,107,0.4);border-radius:6px;padding:3px 9px;font-size:11.5px;font-weight:700;cursor:pointer}
+.lang-btn:hover{background:rgba(201,166,107,0.28)}
+
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,0.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font:700 28px 'Cormorant Garamond',Georgia,serif;letter-spacing:.8px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.logo span{color:var(--gold)}
+.logo-sub{font:700 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-top:-6px}
+.nav-links{display:flex;gap:22px;font-size:13px;font-weight:600;color:#39465a;align-items:center}
+.nav-links a:hover{color:var(--gold-dark)}
+.nav-actions{display:flex;gap:8px;align-items:center}
+.menu-btn{display:none;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;font-size:16px;color:var(--navy)}
+.saved-badge{background:var(--gold);color:#0d182d;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:800;margin-left:4px}
+
+/* Buttons */
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;padding:12px 19px;border:0;border-radius:8px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#0d182d;font-size:13px;font-weight:700;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(201,166,107,0.35);filter:brightness(1.02)}
+.btn.dark{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff}
+.btn.dark:hover{box-shadow:0 8px 24px rgba(11,22,41,0.3)}
+.btn.outline{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.btn.outline:hover{border-color:var(--gold);color:var(--gold-dark);box-shadow:none}
+.btn.ghost{background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.35);backdrop-filter:blur(6px)}
+.btn.ghost:hover{background:rgba(255,255,255,0.18)}
+.btn.wa-btn{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff}
+.btn.sm{padding:8px 12px;font-size:12px;border-radius:6px}
+.btn.saved-on{background:rgba(201,166,107,0.2);color:var(--gold-dark);border:1px solid var(--gold)}
+
+/* Toast Notification */
+.toast{position:fixed;top:86px;right:24px;z-index:80;background:var(--navy);color:#fff;border:1px solid var(--gold);padding:12px 18px;border-radius:10px;font-size:13px;font-weight:600;box-shadow:0 16px 40px rgba(11,22,41,0.35);max-width:360px;animation:fadeUp .2s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* Hero Section */
+.hero{min-height:600px;display:flex;align-items:center;color:#fff;position:relative;background:linear-gradient(100deg,rgba(7,15,29,0.92) 0%,rgba(11,22,41,0.76) 55%,rgba(11,22,41,0.44) 100%),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=85') center/cover;padding:68px 0 112px}
+.wrap{max-width:1240px;width:100%;margin:auto;padding:0 24px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold-light);font-size:11px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;background:rgba(201,166,107,0.14);border:1px solid rgba(201,166,107,0.35);padding:6px 14px;border-radius:999px}
+.hero h1{font-weight:600;font-size:clamp(44px,5.6vw,74px);line-height:1.02;margin:18px 0 16px;letter-spacing:-.5px}
+.hero h1 em{font-style:italic;color:var(--gold-light)}
+.hero-p{max-width:560px;line-height:1.75;color:#dce3ee;font-size:15px}
+.hero-stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.hstat strong{display:block;font-size:24px;font-weight:800;color:var(--gold-light)}
+.hstat span{font-size:11px;color:#cbd5e1;text-transform:uppercase;letter-spacing:1px}
+
+/* Hero AI Quick Search Box */
+.ai-hero-card{background:rgba(11,22,41,0.78);backdrop-filter:blur(18px);border:1px solid rgba(201,166,107,0.42);border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,0.42)}
+.ai-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:var(--gold-light);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:10px}
+.ai-hero-card h3{font-size:26px;font-weight:600;color:#fff;margin-bottom:6px}
+.ai-hero-card p{font-size:12.5px;color:#cbd5e1;margin-bottom:14px}
+.ai-input-wrap{display:flex;gap:8px;margin-bottom:12px}
+.ai-input-wrap input{flex:1;padding:13px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.22);background:rgba(255,255,255,0.09);color:#fff;font-size:13px;outline:none}
+.ai-input-wrap input::placeholder{color:#94a3b8}
+.ai-input-wrap input:focus{border-color:var(--gold);background:rgba(255,255,255,0.15)}
+.ai-chips{display:flex;flex-wrap:wrap;gap:7px}
+.ai-chip{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#e2e8f0;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:600;cursor:pointer;transition:.15s}
+.ai-chip:hover{background:rgba(201,166,107,0.25);border-color:var(--gold);color:#fff}
+
+/* Booking & AI Flight Engine Shell */
+.booking-shell{max-width:1200px;margin:-64px auto 0;position:relative;z-index:15;padding:0 24px}
+.booking{background:#fff;box-shadow:var(--shadow-lg);padding:26px;border-radius:16px;border:1px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:20px;align-items:center}
+.tab{border:1px solid transparent;background:#f3f5f9;padding:10px 16px;color:#475569;font-size:12.5px;font-weight:700;cursor:pointer;border-radius:8px;transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.tab:hover{background:#e9edf5}
+.tab.active{background:var(--navy);color:#fff;box-shadow:0 4px 14px rgba(11,22,41,0.2)}
+.trip-type-row{display:flex;gap:14px;margin-bottom:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;font-weight:600;color:var(--muted)}
+.trip-type-row label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.cabin-select{border:1px solid var(--line);border-radius:6px;padding:4px 8px;margin-left:4px;font-size:12px}
+.ml-auto{margin-left:auto}
+.formgrid{display:grid;grid-template-columns:1.2fr auto 1.2fr 1fr 1fr .9fr auto;gap:10px;align-items:end}
+.formgrid-5{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end}
+.field{position:relative}
+.field label{display:block;color:#64748b;text-transform:uppercase;font-size:10px;letter-spacing:1.1px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d9dfe9;border-radius:8px;color:var(--ink);background:#fff;font-size:13px;min-width:0;transition:border-color .15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,166,107,0.16)}
+.field textarea{min-height:96px;resize:vertical}
+.submit-h{height:43px}
+.swap-btn{height:43px;width:40px;border-radius:8px;border:1px solid var(--line);background:var(--cream);color:var(--navy);cursor:pointer;font-size:16px;font-weight:700;transition:.15s}
+.swap-btn:hover{background:var(--gold-light);border-color:var(--gold)}
+.ac-list{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 36px rgba(11,22,41,0.18);z-index:50;max-height:240px;overflow-y:auto;margin-top:4px}
+.ac-item{padding:10px 12px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;border-bottom:1px solid #f1f4f9}
+.ac-item:hover{background:var(--cream)}
+.ac-code{font-weight:800;color:var(--navy);background:#eef2f8;padding:2px 7px;border-radius:5px;font-size:11px}
+.hidden{display:none!important}
+.hp-field{position:absolute!important;left:-9999px!important;opacity:0!important;pointer-events:none!important;height:0!important;width:0!important}
+.hint{font-size:11.5px;color:var(--muted);line-height:1.6;margin:12px 0 0}
+
+/* AI Flight Results & Smart Filter Bar */
+.results-section{margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+.ai-banner{background:linear-gradient(135deg,#0d1b33,#162b4d);color:#fff;border-radius:12px;padding:16px 20px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border:1px solid rgba(201,166,107,0.4)}
+.ai-banner-title{font-size:13px;font-weight:700;color:var(--gold-light);margin-bottom:3px}
+.ai-banner-text{font-size:13px;color:#e2e8f0}
+.ai-banner-links{display:flex;gap:8px;flex-wrap:wrap}
+.filter-toolbar{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;margin-bottom:16px;background:var(--cream);padding:14px 16px;border-radius:12px;border:1px solid var(--line)}
+.filter-pills{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filter-lbl{font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-right:4px}
+.filter-lbl.spaced{margin-left:10px}
+.fpill{border:1px solid #d8dee9;background:#fff;color:var(--ink);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;cursor:pointer;transition:.15s}
+.fpill:hover{border-color:var(--gold)}
+.fpill.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.price-range-wrap{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;color:var(--navy)}
+.price-slider{accent-color:var(--gold);width:130px}
+.airline-filter-strip{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.flight-list{display:flex;flex-direction:column;gap:12px}
+.flight-card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;display:grid;grid-template-columns:1.15fr 1.55fr .9fr 1.15fr;gap:16px;align-items:center;transition:.2s;position:relative}
+.flight-card:hover{border-color:var(--gold);box-shadow:0 12px 30px rgba(11,22,41,0.08)}
+.flight-card.ai-top{border:1.5px solid var(--gold);background:linear-gradient(180deg,#fffdf9,#fff)}
+.fc-badge-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.fc-badge{font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 8px;border-radius:5px}
+.fc-badge.gold{background:rgba(201,166,107,0.2);color:#7c5b22}
+.fc-badge.green{background:rgba(16,152,86,0.12);color:#0f7a45}
+.fc-badge.blue{background:rgba(29,99,220,0.11);color:#1d4ed8}
+.airline-logo-box{display:flex;align-items:center;gap:12px}
+.airline-iata{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;flex-shrink:0;letter-spacing:.5px}
+.airline-iata.sm{width:40px;height:40px;font-size:13px}
+.airline-name{font-weight:700;font-size:14px;color:var(--navy)}
+.airline-meta{font-size:11.5px;color:var(--muted)}
+.route-line{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:center}
+.time-big{font-size:18px;font-weight:800;color:var(--navy)}
+.next-day{font-size:10px;color:var(--gold-dark)}
+.airport-sm{font-size:11.5px;font-weight:700;color:var(--muted)}
+.dur-mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px}
+.dur-line{width:100%;height:2px;background:linear-gradient(90deg,var(--line),var(--gold),var(--line))}
+.dur-txt{font-size:11px;font-weight:700;color:var(--muted)}
+.stops-txt{font-size:11px;font-weight:700}
+.stops-txt.direct{color:var(--green)}
+.stops-txt.stop{color:#b45309}
+.bag-col{font-size:11.5px;color:var(--muted);line-height:1.6}
+.bag-col strong{color:var(--ink)}
+.price-col{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:7px}
+.price-val{font-size:23px;font-weight:800;color:var(--navy);line-height:1}
+.price-sub{font-size:11px;color:var(--muted)}
+.price-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.empty-flights{padding:28px;text-align:center;color:var(--muted);border:1px solid var(--line);border-radius:12px}
+.live-compare-bar{margin-top:16px;padding:14px 18px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px}
+
+/* Instant Visa Checker Box */
+.visa-result-box{margin-top:16px;padding:18px 20px;border-radius:12px;border:1px solid var(--line);background:#f8fafc;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.visa-result-box.free{background:rgba(16,152,86,0.07);border-color:rgba(16,152,86,0.35)}
+.visa-result-box.req{background:rgba(201,166,107,0.09);border-color:rgba(201,166,107,0.45)}
+.visa-status-pill{display:inline-block;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:800;text-transform:uppercase;margin-bottom:6px}
+.visa-status-pill.free{background:var(--green);color:#fff}
+.visa-status-pill.req{background:var(--navy);color:var(--gold-light)}
+.visa-docs{font-size:13px;color:var(--ink)}
+
+/* Sections */
+section{padding:82px 24px}
+.container{max-width:1200px;margin:auto}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px;flex-wrap:wrap}
+.kicker{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+.kicker.light{color:var(--gold-light)}
+.heading h2,.copy h2{font-weight:600;font-size:clamp(32px,4.2vw,48px);color:var(--navy);margin:8px 0 0;line-height:1.08}
+.heading p{max-width:460px;color:var(--muted);font-size:14px;line-height:1.7}
+.soft{background:var(--cream)}
+
+/* Global Airlines Network Showcase */
+.airline-search-inp{padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-size:13px;min-width:270px}
+.airlines-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.airline-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+.airline-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:var(--shadow)}
+.ac-top{display:flex;align-items:center;gap:11px}
+.ac-info h4{font-size:14px;font-weight:700;color:var(--navy)}
+.ac-info span{font-size:11px;color:var(--muted)}
+.ac-tags{display:flex;gap:6px;flex-wrap:wrap}
+.ac-tag{font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px;background:#f1f5f9;color:#475569}
+.ac-tag.bey{background:rgba(16,152,86,0.12);color:#0f7a45}
+.ac-foot{margin-top:auto;padding-top:10px;border-top:1px solid #f1f4f9;display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:700}
+.ac-foot a,.ac-foot button{background:none;border:0;color:var(--gold-dark);cursor:pointer;font-weight:700;font-size:11.5px}
+.ac-foot a:hover,.ac-foot button:hover{color:var(--navy);text-decoration:underline}
+
+/* Airline Color Badges (No inline styles needed -> strict CSP!) */
+.bg-me{background:#0b6e4f}.bg-tk{background:#c8102e}.bg-ek{background:#d71920}.bg-qr{background:#5c0632}
+.bg-ey{background:#9b7a38}.bg-pc{background:#d99400}.bg-vf{background:#1d4ed8}.bg-fz{background:#0072ce}
+.bg-g9{background:#d9232e}.bg-rj{background:#6e1d2b}.bg-ms{background:#003a70}.bg-af{background:#002157}
+.bg-lh{background:#05164d}.bg-a3{background:#0a2c6b}.bg-cy{background:#006d77}.bg-to{background:#00a651}
+.bg-sv{background:#006c35}.bg-ku{background:#004b87}.bg-j9{background:#0082ca}.bg-gf{background:#8a6d3b}
+.bg-az{background:#00338d}.bg-ba{background:#1c355e}.bg-xq{background:#ea580c}.bg-at{background:#9e1b32}
+
+/* Packages Grid with AI Filter */
+.pkg-controls{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.pkg-count{font-size:12.5px;color:var(--muted);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:1px solid var(--line);background:#fff;border-radius:14px;overflow:hidden;transition:.22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--gold-light)}
+.photo-wrap{height:220px;position:relative;overflow:hidden;background:#0b1629}
+.photo-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card:hover .photo-img{transform:scale(1.04)}
+.tag{position:absolute;top:14px;left:14px;background:rgba(11,22,41,0.88);backdrop-filter:blur(6px);padding:6px 11px;font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:700;color:var(--gold-light);border-radius:6px}
+.visa-tag{position:absolute;top:14px;right:14px;background:rgba(16,152,86,0.92);padding:5px 9px;font-size:10px;font-weight:700;color:#fff;border-radius:6px}
+.visa-tag.req{background:rgba(19,35,65,0.88);color:#e2e8f0}
+.cardbody{padding:20px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:25px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.card-airlines{font-size:11px;font-weight:700;color:var(--gold-dark);margin-bottom:8px}
+.card p{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:16px}
+.cardbottom{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;justify-content:space-between;font-size:12.5px;gap:8px}
+.pkg-price strong{font-size:18px;color:var(--navy)}
+.pkg-unit{color:var(--muted);font-size:11px}
+.pkg-actions{display:flex;gap:8px;align-items:center}
+.link{font-weight:700;color:var(--gold-dark);cursor:pointer;background:none;border:0}
+.link:hover{color:var(--navy)}
+
+/* Security & Trust Banner */
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.trust-icon{font-size:22px;margin-bottom:10px}
+.trust-card h4{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.trust-card p{font-size:12.5px;color:var(--muted);line-height:1.65}
+
+/* Services, Split, Contact & Footer */
+.servicegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
+.service:hover{border-color:var(--gold);transform:translateY(-3px)}
+.service .n{font:italic 28px 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+.service h3{font-size:23px;color:var(--navy);margin:10px 0 8px}
+.service p{font-size:13px;color:var(--muted);line-height:1.7}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.splitpic{min-height:420px;border-radius:16px;background:url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:var(--shadow)}
+.copy p{color:var(--muted);font-size:14px;line-height:1.8;margin:14px 0}
+.copy-actions{display:flex;gap:12px;flex-wrap:wrap}
+.ticks{list-style:none;color:#334155;font-size:14px;line-height:2.3;margin-bottom:22px}
+.ticks li:before{content:"✓";color:var(--gold-dark);font-weight:800;margin-right:10px}
+.contact{background:linear-gradient(135deg,#081122,#112240);color:#fff}
+.contact .heading h2{color:#fff}
+.contact .heading p{color:#cbd5e1}
+.contactgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px}
+.contact-logo{color:#fff}
+.contactinfo{color:#cbd5e1;font-size:14px;line-height:1.95}
+.contactinfo p{margin-top:16px}
+.ig-link{color:var(--gold-light);font-weight:700}
+.contactform{background:#fff;color:var(--ink);padding:28px;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:var(--shadow-lg)}
+.full{grid-column:1/-1}
+.w-full{width:100%}
+footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;border-top:1px solid rgba(201,166,107,0.16)}
+.foot{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.foot strong{font:700 22px 'Cormorant Garamond',Georgia,serif;color:#fff;letter-spacing:.6px}
+.foot-sub{margin-top:4px;font-size:11.5px}
+
+/* Shortlist Modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(7,15,29,0.68);backdrop-filter:blur(6px);z-index:70;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;max-height:80vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow-lg)}
+.modal-head{background:var(--navy);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+.modal-head h4{font-size:15px;color:var(--gold-light)}
+.modal-close{background:none;border:0;color:#cbd5e1;font-size:22px;cursor:pointer}
+.modal-body{padding:18px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.saved-row{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
+.modal-foot{padding:14px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+
+/* Floating AI Concierge Drawer + WhatsApp FAB */
+.fab-stack{position:fixed;right:20px;bottom:20px;z-index:45;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab-ai{background:linear-gradient(135deg,var(--navy2),var(--navy));color:var(--gold-light);border:1.5px solid var(--gold);padding:13px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 10px 28px rgba(11,22,41,0.35);display:flex;align-items:center;gap:8px}
+.fab-ai:hover{transform:translateY(-2px)}
+.floatwa{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:13px 18px;border-radius:999px;font-size:13px;font-weight:700;box-shadow:0 10px 26px rgba(22,163,74,0.35);display:flex;align-items:center;gap:8px}
+.ai-drawer{position:fixed;right:20px;bottom:86px;width:390px;max-width:calc(100vw - 32px);max-height:76vh;background:#fff;border-radius:18px;box-shadow:0 24px 64px rgba(11,22,41,0.32);border:1px solid var(--line);z-index:60;display:flex;flex-direction:column;overflow:hidden}
+.ai-drawer-head{background:var(--navy);color:#fff;padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
+.ai-drawer-head h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:700;color:var(--gold-light)}
+.ai-drawer-sub{font-size:11px;color:#cbd5e1}
+.ai-drawer-head button{background:none;border:0;color:#cbd5e1;font-size:20px;cursor:pointer}
+.ai-chat-body{padding:14px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:10px;background:#f8fafc}
+.chat-msg{padding:11px 13px;border-radius:12px;font-size:12.5px;line-height:1.55;max-width:92%;white-space:pre-line}
+.chat-msg.bot{background:#fff;border:1px solid var(--line);color:var(--ink);align-self:flex-start}
+.chat-msg.user{background:var(--navy);color:#fff;align-self:flex-end}
+.ai-chat-foot{padding:10px;border-top:1px solid var(--line);background:#fff;display:flex;gap:8px}
+.ai-chat-foot input{flex:1;padding:10px 12px;border:1px solid #d9dfe9;border-radius:8px;font-size:12.5px}
+
+/* Responsive */
+@media(max-width:1040px){
+  .hero-grid{grid-template-columns:1fr}
+  .formgrid{grid-template-columns:1fr 1fr}
+  .swap-btn{display:none}
+  .flight-card{grid-template-columns:1fr 1fr}
+  .price-col{align-items:flex-start;text-align:left}
+  .airlines-grid,.trust-grid,.servicegrid{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:740px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:18px 24px;align-items:flex-start}
+  .nav-links.open{display:flex}
+  .menu-btn{display:inline-flex}
+  .topbar-hide-sm{display:none}
+  .formgrid,.formgrid-5,.flight-card,.cards,.airlines-grid,.trust-grid,.servicegrid,.split,.contactgrid,.contactform,.visa-result-box{grid-template-columns:1fr}
+  .filter-toolbar{grid-template-columns:1fr}
+  .contactform .full{grid-column:auto}
+  .hero{padding:48px 0 90px}
+}

@@ -3,267 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Hajar Tours — Tripoli, Lebanon's premier travel office. AI-powered flight search connected to 24+ global airlines, smart filtering, curated packages, hotels, and visa assistance.">
+<meta name="description" content="Hajar Tours — Tripoli, Lebanon's premier travel office. AI-powered flight search connected to 24+ global airlines, smart filtering, curated packages, visa checker, and hardened security.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Hajar Tours | Global Airlines, AI Trip Finder &amp; Bespoke Travel — Tripoli, Lebanon</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --navy:#0b1629;
-  --navy2:#132341;
-  --navy3:#1b3157;
-  --gold:#c9a66b;
-  --gold-light:#e6cc9c;
-  --gold-dark:#9d7b41;
-  --cream:#f7f5f0;
-  --ink:#131e31;
-  --muted:#5f6c80;
-  --line:#e5e8ef;
-  --white:#ffffff;
-  --green:#109856;
-  --blue:#1d63dc;
-  --shadow:0 18px 50px rgba(11,22,41,0.10);
-  --shadow-lg:0 24px 64px rgba(11,22,41,0.18);
-  --radius:14px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{color:var(--ink);font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit}
-h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
-
-/* Topbar & Sticky Luxury Header */
-.topbar{background:#070f1d;color:#cbd5e1;padding:9px 5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.35px;border-bottom:1px solid rgba(201,166,107,0.18)}
-.topbar-right{display:flex;gap:18px;align-items:center}
-.topbar-badge{color:var(--gold-light);font-weight:600}
-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{max-width:1240px;margin:auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font:700 28px 'Cormorant Garamond',Georgia,serif;letter-spacing:.8px;color:var(--navy);display:flex;align-items:center;gap:8px}
-.logo span{color:var(--gold)}
-.logo-sub{font:700 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-top:-6px}
-.nav-links{display:flex;gap:24px;font-size:13px;font-weight:600;color:#39465a;align-items:center}
-.nav-links a:hover{color:var(--gold-dark)}
-.nav-actions{display:flex;gap:10px;align-items:center}
-.menu-btn{display:none;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;font-size:16px;color:var(--navy)}
-
-/* Buttons */
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:8px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#0d182d;font-size:13px;font-weight:700;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s;white-space:nowrap}
-.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(201,166,107,0.35);filter:brightness(1.02)}
-.btn.dark{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff}
-.btn.dark:hover{box-shadow:0 8px 24px rgba(11,22,41,0.3)}
-.btn.outline{background:#fff;color:var(--navy);border:1px solid var(--line)}
-.btn.outline:hover{border-color:var(--gold);color:var(--gold-dark);box-shadow:none}
-.btn.ghost{background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.35);backdrop-filter:blur(6px)}
-.btn.ghost:hover{background:rgba(255,255,255,0.18)}
-.btn.wa-btn{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff}
-.btn.sm{padding:8px 13px;font-size:12px;border-radius:6px}
-
-/* Hero Section */
-.hero{min-height:610px;display:flex;align-items:center;color:#fff;position:relative;background:linear-gradient(100deg,rgba(7,15,29,0.92) 0%,rgba(11,22,41,0.74) 55%,rgba(11,22,41,0.42) 100%),url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=85') center/cover;padding:70px 0 110px}
-.wrap{max-width:1240px;width:100%;margin:auto;padding:0 24px}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold-light);font-size:11px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;background:rgba(201,166,107,0.14);border:1px solid rgba(201,166,107,0.35);padding:6px 14px;border-radius:999px}
-.hero h1{font-weight:600;font-size:clamp(44px,5.6vw,74px);line-height:1.02;margin:18px 0 16px;letter-spacing:-.5px}
-.hero h1 em{font-style:italic;color:var(--gold-light)}
-.hero-p{max-width:560px;line-height:1.75;color:#dce3ee;font-size:15px}
-.hero-stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
-.hstat strong{display:block;font-size:24px;font-weight:800;color:var(--gold-light)}
-.hstat span{font-size:11px;color:#cbd5e1;text-transform:uppercase;letter-spacing:1px}
-
-/* Hero AI Quick Search Box */
-.ai-hero-card{background:rgba(11,22,41,0.76);backdrop-filter:blur(18px);border:1px solid rgba(201,166,107,0.38);border-radius:18px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,0.4)}
-.ai-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:var(--gold-light);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:10px}
-.ai-hero-card h3{font-size:26px;font-weight:600;color:#fff;margin-bottom:6px}
-.ai-hero-card p{font-size:12.5px;color:#cbd5e1;margin-bottom:14px}
-.ai-input-wrap{display:flex;gap:8px;margin-bottom:12px}
-.ai-input-wrap input{flex:1;padding:13px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.09);color:#fff;font-size:13px;outline:none}
-.ai-input-wrap input::placeholder{color:#94a3b8}
-.ai-input-wrap input:focus{border-color:var(--gold);background:rgba(255,255,255,0.14)}
-.ai-chips{display:flex;flex-wrap:wrap;gap:7px}
-.ai-chip{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#e2e8f0;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:600;cursor:pointer;transition:.15s}
-.ai-chip:hover{background:rgba(201,166,107,0.25);border-color:var(--gold);color:#fff}
-
-/* Booking & AI Flight Engine Shell */
-.booking-shell{max-width:1200px;margin:-64px auto 0;position:relative;z-index:15;padding:0 24px}
-.booking{background:#fff;box-shadow:var(--shadow-lg);padding:26px;border-radius:16px;border:1px solid var(--line)}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:20px;align-items:center}
-.tab{border:1px solid transparent;background:#f3f5f9;padding:10px 16px;color:#475569;font-size:12.5px;font-weight:700;cursor:pointer;border-radius:8px;transition:.15s;display:inline-flex;align-items:center;gap:6px}
-.tab:hover{background:#e9edf5}
-.tab.active{background:var(--navy);color:#fff;box-shadow:0 4px 14px rgba(11,22,41,0.2)}
-.trip-type-row{display:flex;gap:14px;margin-bottom:14px;align-items:center;flex-wrap:wrap;font-size:12.5px;font-weight:600;color:var(--muted)}
-.trip-type-row label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
-.formgrid{display:grid;grid-template-columns:1.2fr auto 1.2fr 1fr 1fr .9fr auto;gap:10px;align-items:end}
-.formgrid-5{display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;align-items:end}
-.field{position:relative}
-.field label{display:block;color:#64748b;text-transform:uppercase;font-size:10px;letter-spacing:1.1px;font-weight:700;margin-bottom:6px}
-.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d9dfe9;border-radius:8px;color:var(--ink);background:#fff;font-size:13px;min-width:0;transition:border-color .15s}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,166,107,0.16)}
-.field textarea{min-height:96px;resize:vertical}
-.swap-btn{height:43px;width:40px;border-radius:8px;border:1px solid var(--line);background:var(--cream);color:var(--navy);cursor:pointer;font-size:16px;font-weight:700;transition:.15s}
-.swap-btn:hover{background:var(--gold-light);border-color:var(--gold)}
-.ac-list{position:absolute;top:100%;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 36px rgba(11,22,41,0.18);z-index:50;max-height:240px;overflow-y:auto;margin-top:4px}
-.ac-item{padding:10px 12px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;border-bottom:1px solid #f1f4f9}
-.ac-item:hover{background:var(--cream)}
-.ac-code{font-weight:800;color:var(--navy);background:#eef2f8;padding:2px 7px;border-radius:5px;font-size:11px}
-.hidden{display:none!important}
-.hint{font-size:11.5px;color:var(--muted);line-height:1.6;margin:12px 0 0}
-
-/* AI Flight Results & Smart Filter Bar */
-.results-section{margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
-.ai-banner{background:linear-gradient(135deg,#0d1b33,#162b4d);color:#fff;border-radius:12px;padding:16px 20px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border:1px solid rgba(201,166,107,0.4)}
-.ai-banner-title{font-size:13px;font-weight:700;color:var(--gold-light);margin-bottom:3px}
-.ai-banner-text{font-size:13px;color:#e2e8f0}
-.filter-toolbar{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;margin-bottom:16px;background:var(--cream);padding:14px 16px;border-radius:12px;border:1px solid var(--line)}
-.filter-pills{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.fpill{border:1px solid #d8dee9;background:#fff;color:var(--ink);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:600;cursor:pointer;transition:.15s}
-.fpill:hover{border-color:var(--gold)}
-.fpill.active{background:var(--navy);color:#fff;border-color:var(--navy)}
-.price-range-wrap{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;color:var(--navy)}
-.airline-filter-strip{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
-.flight-list{display:flex;flex-direction:column;gap:12px}
-.flight-card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff;display:grid;grid-template-columns:1.15fr 1.6fr .9fr 1.05fr;gap:16px;align-items:center;transition:.2s;position:relative}
-.flight-card:hover{border-color:var(--gold);box-shadow:0 12px 30px rgba(11,22,41,0.08)}
-.flight-card.ai-top{border:1.5px solid var(--gold);background:linear-gradient(180deg,#fffdf9,#fff)}
-.fc-badge-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
-.fc-badge{font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:3px 8px;border-radius:5px}
-.fc-badge.gold{background:rgba(201,166,107,0.2);color:#7c5b22}
-.fc-badge.green{background:rgba(16,152,86,0.12);color:#0f7a45}
-.fc-badge.blue{background:rgba(29,99,220,0.11);color:#1d4ed8}
-.airline-logo-box{display:flex;align-items:center;gap:12px}
-.airline-iata{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;flex-shrink:0;letter-spacing:.5px}
-.airline-name{font-weight:700;font-size:14px;color:var(--navy)}
-.airline-meta{font-size:11.5px;color:var(--muted)}
-.route-line{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:center}
-.time-big{font-size:18px;font-weight:800;color:var(--navy)}
-.airport-sm{font-size:11.5px;font-weight:700;color:var(--muted)}
-.dur-mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px}
-.dur-line{width:100%;height:2px;background:linear-gradient(90deg,var(--line),var(--gold),var(--line));position:relative}
-.dur-txt{font-size:11px;font-weight:700;color:var(--muted)}
-.stops-txt{font-size:11px;font-weight:700}
-.stops-txt.direct{color:var(--green)}
-.stops-txt.stop{color:#b45309}
-.bag-col{font-size:11.5px;color:var(--muted);line-height:1.6}
-.bag-col strong{color:var(--ink)}
-.price-col{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:7px}
-.price-val{font-size:24px;font-weight:800;color:var(--navy);line-height:1}
-.price-sub{font-size:11px;color:var(--muted)}
-.price-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.live-compare-bar{margin-top:16px;padding:14px 18px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px}
-
-/* Sections */
-section{padding:84px 24px}
-.container{max-width:1200px;margin:auto}
-.heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px;flex-wrap:wrap}
-.kicker{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
-.heading h2,.copy h2{font-weight:600;font-size:clamp(32px,4.2vw,48px);color:var(--navy);margin:8px 0 0;line-height:1.08}
-.heading p{max-width:460px;color:var(--muted);font-size:14px;line-height:1.7}
-.soft{background:var(--cream)}
-
-/* Global Airlines Network Showcase */
-.airlines-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.airline-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:.2s}
-.airline-card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:var(--shadow)}
-.ac-top{display:flex;align-items:center;gap:11px}
-.ac-info h4{font-size:14px;font-weight:700;color:var(--navy)}
-.ac-info span{font-size:11px;color:var(--muted)}
-.ac-tags{display:flex;gap:6px;flex-wrap:wrap}
-.ac-tag{font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px;background:#f1f5f9;color:#475569}
-.ac-tag.bey{background:rgba(16,152,86,0.12);color:#0f7a45}
-.ac-foot{margin-top:auto;padding-top:10px;border-top:1px solid #f1f4f9;display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:700}
-.ac-foot a,.ac-foot button{background:none;border:0;color:var(--gold-dark);cursor:pointer;font-weight:700;font-size:11.5px}
-.ac-foot a:hover,.ac-foot button:hover{color:var(--navy);text-decoration:underline}
-
-/* Packages Grid with AI Filter */
-.pkg-controls{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid var(--line);background:#fff;border-radius:14px;overflow:hidden;transition:.22s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--gold-light)}
-.photo{height:220px;background-size:cover;background-position:center;position:relative}
-.tag{position:absolute;top:14px;left:14px;background:rgba(11,22,41,0.88);backdrop-filter:blur(6px);padding:6px 11px;font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:700;color:var(--gold-light);border-radius:6px}
-.visa-tag{position:absolute;top:14px;right:14px;background:rgba(16,152,86,0.92);padding:5px 9px;font-size:10px;font-weight:700;color:#fff;border-radius:6px}
-.visa-tag.req{background:rgba(19,35,65,0.88);color:#e2e8f0}
-.cardbody{padding:20px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:25px;font-weight:600;color:var(--navy);margin-bottom:6px}
-.card-airlines{font-size:11px;font-weight:700;color:var(--gold-dark);margin-bottom:8px}
-.card p{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:16px}
-.cardbottom{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:flex;align-items:center;justify-content:space-between;font-size:12.5px}
-.pkg-price strong{font-size:18px;color:var(--navy)}
-.link{font-weight:700;color:var(--gold-dark);cursor:pointer;background:none;border:0}
-.link:hover{color:var(--navy)}
-
-/* Services, Split, Dual & Contact */
-.servicegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.service{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
-.service:hover{border-color:var(--gold);transform:translateY(-3px)}
-.service .n{font:italic 28px 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
-.service h3{font-size:23px;color:var(--navy);margin:10px 0 8px}
-.service p{font-size:13px;color:var(--muted);line-height:1.7}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.splitpic{min-height:420px;border-radius:16px;background:url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:var(--shadow)}
-.copy p{color:var(--muted);font-size:14px;line-height:1.8;margin:14px 0}
-.ticks{list-style:none;color:#334155;font-size:14px;line-height:2.3;margin-bottom:22px}
-.ticks li:before{content:"✓";color:var(--gold-dark);font-weight:800;margin-right:10px}
-.contact{background:linear-gradient(135deg,#081122,#112240);color:#fff}
-.contact .heading h2{color:#fff}
-.contact .heading p{color:#cbd5e1}
-.contactgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px}
-.contactinfo{color:#cbd5e1;font-size:14px;line-height:1.95}
-.contactinfo p{margin-top:16px}
-.contactform{background:#fff;color:var(--ink);padding:28px;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:var(--shadow-lg)}
-.full{grid-column:1/-1}
-footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;border-top:1px solid rgba(201,166,107,0.16)}
-.foot{max-width:1200px;margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-.foot strong{font:700 22px 'Cormorant Garamond',Georgia,serif;color:#fff;letter-spacing:.6px}
-
-/* Floating AI Concierge Drawer + WhatsApp FAB */
-.fab-stack{position:fixed;right:20px;bottom:20px;z-index:45;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
-.fab-ai{background:linear-gradient(135deg,var(--navy2),var(--navy));color:var(--gold-light);border:1.5px solid var(--gold);padding:13px 18px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 10px 28px rgba(11,22,41,0.35);display:flex;align-items:center;gap:8px}
-.fab-ai:hover{transform:translateY(-2px)}
-.floatwa{background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:13px 18px;border-radius:999px;font-size:13px;font-weight:700;box-shadow:0 10px 26px rgba(22,163,74,0.35);display:flex;align-items:center;gap:8px}
-.ai-drawer{position:fixed;right:20px;bottom:86px;width:380px;max-width:calc(100vw - 32px);max-height:76vh;background:#fff;border-radius:18px;box-shadow:0 24px 64px rgba(11,22,41,0.32);border:1px solid var(--line);z-index:60;display:flex;flex-direction:column;overflow:hidden}
-.ai-drawer-head{background:var(--navy);color:#fff;padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
-.ai-drawer-head h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:700;color:var(--gold-light)}
-.ai-drawer-head button{background:none;border:0;color:#cbd5e1;font-size:20px;cursor:pointer}
-.ai-chat-body{padding:14px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:10px;background:#f8fafc}
-.chat-msg{padding:11px 13px;border-radius:12px;font-size:12.5px;line-height:1.55;max-width:92%}
-.chat-msg.bot{background:#fff;border:1px solid var(--line);color:var(--ink);align-self:flex-start}
-.chat-msg.user{background:var(--navy);color:#fff;align-self:flex-end}
-.ai-chat-foot{padding:10px;border-top:1px solid var(--line);background:#fff;display:flex;gap:8px}
-.ai-chat-foot input{flex:1;padding:10px 12px;border:1px solid #d9dfe9;border-radius:8px;font-size:12.5px}
-
-/* Responsive */
-@media(max-width:1040px){
-  .hero-grid{grid-template-columns:1fr}
-  .formgrid{grid-template-columns:1fr 1fr}
-  .swap-btn{display:none}
-  .flight-card{grid-template-columns:1fr 1fr}
-  .price-col{align-items:flex-start;text-align:left}
-  .airlines-grid{grid-template-columns:repeat(2,1fr)}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .servicegrid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:740px){
-  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:18px 24px;align-items:flex-start}
-  .nav-links.open{display:flex}
-  .menu-btn{display:inline-flex}
-  .topbar span:last-child{display:none}
-  .formgrid,.formgrid-5,.flight-card,.cards,.airlines-grid,.servicegrid,.split,.contactgrid,.contactform{grid-template-columns:1fr}
-  .filter-toolbar{grid-template-columns:1fr}
-  .contactform .full{grid-column:auto}
-  .hero{padding:48px 0 90px}
-}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <div class="topbar">
-  <span class="topbar-badge">✦ NORTHLAND HAJAR TOURS &nbsp;&bull;&nbsp; IATA-ALIGNED GLOBAL FLIGHT DESK</span>
+  <span class="topbar-badge">✦ NORTHLAND HAJAR TOURS &nbsp;&bull;&nbsp; GLOBAL AVIATION DESK</span>
   <div class="topbar-right">
-    <span>Tripoli, Lebanon (Karameh St.)</span>
-    <span>WhatsApp: <strong>+961 76 445 440</strong></span>
-    <span>Office: <strong>06 445 490</strong></span>
+    <span class="sec-pill" title="Strict CSP, HSTS Preload, Zero-Tracker & Direct Office Desk">🔒 Verified HTTPS &amp; Privacy-First</span>
+    <span class="topbar-hide-sm">Tripoli, Lebanon &bull; <strong>+961 76 445 440</strong> &bull; Office <strong>06 445 490</strong></span>
+    <select id="currencySelect" class="top-select" aria-label="Select Currency">
+      <option value="USD">USD ($)</option>
+      <option value="EUR">EUR (€)</option>
+      <option value="AED">AED (د.إ)</option>
+      <option value="GBP">GBP (£)</option>
+    </select>
+    <button type="button" id="langToggle" class="lang-btn" aria-label="Switch Language">العربية</button>
   </div>
 </div>
 
@@ -273,19 +34,22 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
       <div>HAJAR <span>TOURS</span><span class="logo-sub">Travel &amp; Aviation Desk</span></div>
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="#booking">AI Flight Search</a>
-      <a href="#airlines">24+ Airlines</a>
-      <a href="#packages">Smart Packages</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact Office</a>
+      <a href="#booking" data-i18n="nav_flights">AI Flight Search</a>
+      <a href="#airlines" data-i18n="nav_airlines">24+ Airlines</a>
+      <a href="#packages" data-i18n="nav_packages">Smart Packages</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#contact" data-i18n="nav_contact">Contact Office</a>
     </nav>
     <div class="nav-actions">
-      <button class="btn outline sm" onclick="toggleAiDrawer(true)">✨ AI Trip Planner</button>
-      <a class="btn sm" href="#booking">Book Flights</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <button type="button" class="btn outline sm" id="openSavedBtn">♡ <span data-i18n="saved_btn">Saved</span> <span class="saved-badge" id="savedCountBadge">0</span></button>
+      <button type="button" class="btn outline sm" id="openAiHeaderBtn">✨ <span data-i18n="ai_btn">AI Planner</span></button>
+      <a class="btn sm" href="#booking" data-i18n="book_btn">Book Flights</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
+
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
 <main>
   <!-- Hero + Natural Language AI Trip Finder -->
@@ -293,29 +57,29 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow">✦ Connected to 24+ Global Airlines &bull; AI-Powered Search</div>
-          <h1>Travel beyond<br><em>expectations.</em></h1>
-          <p class="hero-p">
-            From Beirut (BEY) to every major hub worldwide. Compare routes across Middle East Airlines, Turkish Airlines, Emirates, Qatar Airways, Air France, Lufthansa &amp; more — with intelligent AI filtering and direct office ticketing support in Tripoli.
+          <div class="eyebrow" data-i18n="hero_eyebrow">✦ Connected to 24+ Global Airlines &bull; AI-Powered Search</div>
+          <h1 data-i18n="hero_title">Travel beyond<br><em>expectations.</em></h1>
+          <p class="hero-p" data-i18n="hero_desc">
+            From Beirut (BEY) to every major hub worldwide. Compare routes across Middle East Airlines, Turkish Airlines, Emirates, Qatar Airways, Air France, Lufthansa &amp; more — with intelligent AI filtering, instant Lebanese passport visa checks, and direct office ticketing in Tripoli.
           </p>
           <div class="hero-stats">
-            <div class="hstat"><strong>24+</strong><span>Global Airlines</span></div>
-            <div class="hstat"><strong>60+</strong><span>Airports &amp; Hubs</span></div>
-            <div class="hstat"><strong>AI</strong><span>Smart Filtering</span></div>
-            <div class="hstat"><strong>24/7</strong><span>WhatsApp Desk</span></div>
+            <div class="hstat"><strong>24+</strong><span data-i18n="stat_airlines">Global Airlines</span></div>
+            <div class="hstat"><strong>47+</strong><span data-i18n="stat_airports">Airports &amp; Hubs</span></div>
+            <div class="hstat"><strong>35+</strong><span data-i18n="stat_visas">Visa Profiles</span></div>
+            <div class="hstat"><strong>24/7</strong><span data-i18n="stat_desk">WhatsApp Desk</span></div>
           </div>
         </div>
 
         <!-- Natural-Language AI Search Widget -->
         <div class="ai-hero-card">
           <div class="ai-badge">✨ HAJAR AI SMART TRIP FINDER</div>
-          <h3>Describe your ideal trip</h3>
-          <p>Type naturally — our AI parses destination, budget, direct flights, visa-free preference &amp; airlines automatically.</p>
-          <form id="aiHeroForm" class="ai-input-wrap">
-            <input id="aiHeroQuery" placeholder="e.g. Direct flight from Beirut to Istanbul under $320" autocomplete="off">
-            <button class="btn" type="submit">Ask AI</button>
+          <h3 data-i18n="ai_hero_h3">Describe your ideal trip</h3>
+          <p data-i18n="ai_hero_p">Type naturally — our AI parses destination, budget, direct flights, visa-free preference &amp; airlines automatically.</p>
+          <form id="aiHeroForm" class="ai-input-wrap" novalidate>
+            <input id="aiHeroQuery" maxlength="160" placeholder="e.g. Direct flight from Beirut to Istanbul under $320" autocomplete="off">
+            <button class="btn" type="submit" data-i18n="ask_ai">Ask AI</button>
           </form>
-          <div class="ai-chips">
+          <div class="ai-chips" id="aiHeroChips">
             <button type="button" class="ai-chip" data-ai="Direct flight from Beirut to Istanbul under $350">✈️ Beirut → Istanbul Direct</button>
             <button type="button" class="ai-chip" data-ai="Beirut to Dubai on Emirates or MEA">🇦🇪 Dubai on Emirates/MEA</button>
             <button type="button" class="ai-chip" data-ai="Visa-free beach getaway from Lebanon under $500">🏖️ Visa-Free Under $500</button>
@@ -331,10 +95,10 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
   <div class="booking-shell" id="booking">
     <div class="booking">
       <div class="tabs" role="tablist">
-        <button class="tab active" data-tab="flight">✈️ Flights (24+ Airlines)</button>
-        <button class="tab" data-tab="hotel">🏨 Hotels</button>
-        <button class="tab" data-tab="package">🌍 AI Packages</button>
-        <button class="tab" data-tab="visa">🛂 Visa Assistance</button>
+        <button type="button" class="tab active" data-tab="flight">✈️ Flights (24+ Airlines)</button>
+        <button type="button" class="tab" data-tab="hotel">🏨 Hotels</button>
+        <button type="button" class="tab" data-tab="package">🌍 AI Packages</button>
+        <button type="button" class="tab" data-tab="visa">🛂 Instant Visa Checker</button>
       </div>
 
       <!-- FLIGHT SEARCH FORM -->
@@ -342,9 +106,9 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
         <div class="trip-type-row">
           <label><input type="radio" name="tripType" value="round" checked> Round Trip</label>
           <label><input type="radio" name="tripType" value="oneway"> One Way</label>
-          <label style="margin-left:auto;">
+          <label class="ml-auto">
             Cabin:
-            <select id="cabin" style="border:1px solid var(--line);border-radius:6px;padding:4px 8px;margin-left:4px;font-size:12px;">
+            <select id="cabin" class="cabin-select">
               <option value="Economy">Economy</option>
               <option value="Premium Economy">Premium Economy</option>
               <option value="Business">Business Class</option>
@@ -354,20 +118,20 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
 
         <div class="formgrid">
           <div class="field">
-            <label>From (Airport / City)</label>
-            <input id="from" value="Beirut (BEY)" placeholder="Beirut (BEY)" autocomplete="off" required>
+            <label for="from">From (Airport / City)</label>
+            <input id="from" maxlength="60" value="Beirut (BEY)" placeholder="Beirut (BEY)" autocomplete="off" required>
             <div class="ac-list hidden" id="fromAc"></div>
           </div>
-          <button type="button" class="swap-btn" id="swapAirports" title="Swap origin and destination">⇄</button>
+          <button type="button" class="swap-btn" id="swapAirports" title="Swap origin and destination" aria-label="Swap airports">⇄</button>
           <div class="field">
-            <label>To (Destination)</label>
-            <input id="to" value="Istanbul (IST)" placeholder="City or airport code" autocomplete="off" required>
+            <label for="to">To (Destination)</label>
+            <input id="to" maxlength="60" value="Istanbul (IST)" placeholder="City or airport code" autocomplete="off" required>
             <div class="ac-list hidden" id="toAc"></div>
           </div>
-          <div class="field"><label>Departure</label><input id="depart" type="date" required></div>
-          <div class="field" id="returnWrap"><label>Return</label><input id="returnDate" type="date"></div>
+          <div class="field"><label for="depart">Departure</label><input id="depart" type="date" required></div>
+          <div class="field" id="returnWrap"><label for="returnDate">Return</label><input id="returnDate" type="date"></div>
           <div class="field">
-            <label>Passengers</label>
+            <label for="pax">Passengers</label>
             <select id="pax">
               <option value="1">1 Adult</option>
               <option value="2">2 Adults</option>
@@ -376,45 +140,49 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
               <option value="5">5+ Group</option>
             </select>
           </div>
-          <button class="btn dark" type="submit" style="height:43px;">✨ Search Airlines</button>
+          <button class="btn dark submit-h" type="submit">✨ Search Airlines</button>
         </div>
 
         <p class="hint">
-          Instant AI flight comparison across 24+ global carriers with direct links to live airline portals &amp; 1-click confirmed office ticketing via Hajar Tours WhatsApp (+961 76 445 440).
+          Instant AI flight comparison across 24+ global carriers with verified direct links to live airline portals &amp; 1-click confirmed office ticketing via Hajar Tours WhatsApp (+961 76 445 440).
         </p>
       </form>
 
       <!-- HOTEL FORM -->
       <form id="hotelForm" class="bookingform hidden">
+        <input type="text" class="hp-field" name="website" tabindex="-1" autocomplete="off">
         <div class="formgrid-5">
-          <div class="field"><label>Destination City / Resort</label><input id="hotelCity" placeholder="e.g. Istanbul, Dubai, Sharm El Sheikh" required></div>
-          <div class="field"><label>Check-in</label><input id="checkin" type="date" required></div>
-          <div class="field"><label>Check-out</label><input id="checkout" type="date" required></div>
-          <div class="field"><label>Guests &amp; Star Rating</label><select id="guests"><option>2 Guests · 1 Room · 4★/5★</option><option>1 Guest · 1 Room · Best Value</option><option>2 Guests · 1 Room · 5★ Luxury</option><option>4 Guests · 2 Rooms · Family</option></select></div>
-          <button class="btn dark" type="submit" style="height:43px;">Request Hotel Quote</button>
+          <div class="field"><label for="hotelCity">Destination City / Resort</label><input id="hotelCity" maxlength="80" placeholder="e.g. Istanbul, Dubai, Sharm El Sheikh" required></div>
+          <div class="field"><label for="checkin">Check-in</label><input id="checkin" type="date" required></div>
+          <div class="field"><label for="checkout">Check-out</label><input id="checkout" type="date" required></div>
+          <div class="field"><label for="guests">Guests &amp; Star Rating</label><select id="guests"><option>2 Guests · 1 Room · 4★/5★</option><option>1 Guest · 1 Room · Best Value</option><option>2 Guests · 1 Room · 5★ Luxury</option><option>4 Guests · 2 Rooms · Family</option></select></div>
+          <button class="btn dark submit-h" type="submit">Request Hotel Quote</button>
         </div>
       </form>
 
       <!-- PACKAGE FORM -->
       <form id="packageForm" class="bookingform hidden">
+        <input type="text" class="hp-field" name="website" tabindex="-1" autocomplete="off">
         <div class="formgrid-5">
-          <div class="field"><label>Destination or Vibe</label><input id="packageDest" placeholder="e.g. Italy, Visa-free beach, Honeymoon" required></div>
-          <div class="field"><label>Departure Date</label><input id="packageDate" type="date"></div>
-          <div class="field"><label>Travelers</label><select id="packagePax"><option>2 Travelers</option><option>1 Traveler</option><option>3 Travelers</option><option>4 Travelers (Family)</option><option>5+ Group</option></select></div>
-          <div class="field"><label>Max Budget / Person</label><input id="budget" placeholder="e.g. $650"></div>
-          <button class="btn dark" type="submit" style="height:43px;">✨ Match Packages</button>
+          <div class="field"><label for="packageDest">Destination or Vibe</label><input id="packageDest" maxlength="80" placeholder="e.g. Italy, Visa-free beach, Honeymoon" required></div>
+          <div class="field"><label for="packageDate">Departure Date</label><input id="packageDate" type="date"></div>
+          <div class="field"><label for="packagePax">Travelers</label><select id="packagePax"><option>2 Travelers</option><option>1 Traveler</option><option>3 Travelers</option><option>4 Travelers (Family)</option><option>5+ Group</option></select></div>
+          <div class="field"><label for="budget">Max Budget / Person</label><input id="budget" maxlength="30" placeholder="e.g. $650"></div>
+          <button class="btn dark submit-h" type="submit">✨ Match Packages</button>
         </div>
       </form>
 
-      <!-- VISA FORM -->
+      <!-- INSTANT VISA CHECKER + REQUEST FORM -->
       <form id="visaForm" class="bookingform hidden">
+        <input type="text" class="hp-field" name="website" tabindex="-1" autocomplete="off">
         <div class="formgrid-5">
-          <div class="field"><label>Destination Country</label><input id="visaCountry" placeholder="e.g. Italy (Schengen), UAE, UK" required></div>
-          <div class="field"><label>Nationality</label><input id="nationality" value="Lebanese" placeholder="e.g. Lebanese"></div>
-          <div class="field"><label>Travel Purpose</label><select id="purpose"><option>Tourism</option><option>Business</option><option>Family Visit</option><option>Study</option><option>Medical</option></select></div>
-          <div class="field"><label>Expected Travel Date</label><input id="visaDate" type="date"></div>
-          <button class="btn dark" type="submit" style="height:43px;">Get Visa Checklist</button>
+          <div class="field"><label for="visaCountry">Destination Country</label><input id="visaCountry" maxlength="60" placeholder="e.g. Türkiye, Italy, UAE, Georgia, UK" autocomplete="off" required></div>
+          <div class="field"><label for="nationality">Passport Nationality</label><input id="nationality" maxlength="40" value="Lebanese" placeholder="e.g. Lebanese"></div>
+          <div class="field"><label for="purpose">Travel Purpose</label><select id="purpose"><option>Tourism</option><option>Business</option><option>Family Visit</option><option>Study</option><option>Medical</option></select></div>
+          <div class="field"><label for="visaDate">Expected Travel Date</label><input id="visaDate" type="date"></div>
+          <button class="btn dark submit-h" type="submit">Check Visa Rules</button>
         </div>
+        <div id="visaResultBox" class="visa-result-box hidden"></div>
       </form>
 
       <!-- LIVE AI FLIGHT RESULTS & SMART FILTER PANEL -->
@@ -424,28 +192,28 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
             <div class="ai-banner-title">✨ HAJAR AI ROUTE INSIGHT</div>
             <div class="ai-banner-text" id="aiSummaryText">Analyzing routes across global airlines...</div>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <a id="gFlightsLiveLink" class="btn sm" target="_blank" rel="noopener">🌐 Live Google Flights ↗</a>
-            <a id="skyscannerLiveLink" class="btn ghost sm" target="_blank" rel="noopener">Skyscanner Live ↗</a>
+          <div class="ai-banner-links">
+            <a id="gFlightsLiveLink" class="btn sm" target="_blank" rel="noopener noreferrer">🌐 Live Google Flights ↗</a>
+            <a id="skyscannerLiveLink" class="btn ghost sm" target="_blank" rel="noopener noreferrer">Skyscanner Live ↗</a>
           </div>
         </div>
 
         <!-- Multi-Facet Smart Filters -->
         <div class="filter-toolbar">
           <div class="filter-pills">
-            <span style="font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-right:4px;">Sort:</span>
+            <span class="filter-lbl">Sort:</span>
             <button type="button" class="fpill active" data-sort="ai">✨ AI Best Match</button>
             <button type="button" class="fpill" data-sort="price">💰 Cheapest</button>
             <button type="button" class="fpill" data-sort="duration">⚡ Fastest</button>
             <button type="button" class="fpill" data-sort="depart">🛫 Earliest</button>
-            <span style="font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin:0 4px 0 10px;">Stops:</span>
+            <span class="filter-lbl spaced">Stops:</span>
             <button type="button" class="fpill active" data-stops="any">Any</button>
             <button type="button" class="fpill" data-stops="0">Direct Only</button>
             <button type="button" class="fpill" data-stops="1">1 Stop</button>
           </div>
           <div class="price-range-wrap">
             <span>Max Price: <strong id="maxPriceLabel">$1,800</strong></span>
-            <input type="range" id="maxPriceSlider" min="150" max="2000" step="25" value="1800" style="accent-color:var(--gold);width:130px;">
+            <input type="range" id="maxPriceSlider" class="price-slider" min="150" max="2000" step="25" value="1800" aria-label="Maximum ticket price">
           </div>
         </div>
 
@@ -471,7 +239,7 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
           <div class="kicker">Global Aviation Network</div>
           <h2>Connected to 24+ World Airlines</h2>
         </div>
-        <p>Direct connections from Beirut–Rafic Hariri International Airport (BEY) and global alliances. Search fares, verify baggage rules, or jump straight to any carrier's portal.</p>
+        <p>Direct connections from Beirut–Rafic Hariri International Airport (BEY) and global alliances. Search fares, verify baggage rules, or jump straight to any verified carrier portal.</p>
       </div>
 
       <div class="pkg-controls">
@@ -482,7 +250,7 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
           <button type="button" class="fpill" data-region="tr">Türkiye &amp; Low-Cost</button>
           <button type="button" class="fpill" data-region="eu">Europe &amp; Global</button>
         </div>
-        <input id="airlineSearchInput" placeholder="Filter airline name or IATA (e.g. MEA, EK, TK)..." style="padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-size:13px;min-width:270px;">
+        <input id="airlineSearchInput" class="airline-search-inp" maxlength="50" placeholder="Filter airline name or IATA (e.g. MEA, EK, TK)...">
       </div>
 
       <div class="airlines-grid" id="airlinesGrid"></div>
@@ -497,7 +265,7 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
           <div class="kicker">AI-Curated Escapes</div>
           <h2>Journeys Worth Taking</h2>
         </div>
-        <p>Filter by travel style, budget, or Lebanese passport visa-free status. Every package includes flight options, hotel selection, and Hajar Tours ground support.</p>
+        <p>Filter by travel style, budget, or Lebanese passport visa-free status. Save favorites to your shortlist and send them to our desk in one click.</p>
       </div>
 
       <div class="pkg-controls">
@@ -509,7 +277,7 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
           <button type="button" class="fpill" data-pkg="luxury">✨ Luxury &amp; Honeymoon</button>
           <button type="button" class="fpill" data-pkg="budget">💰 Under $550</button>
         </div>
-        <div style="font-size:12.5px;color:var(--muted);font-weight:600;" id="pkgCountLabel">Showing 9 curated packages</div>
+        <div class="pkg-count" id="pkgCountLabel">Showing 9 curated packages</div>
       </div>
 
       <div class="cards" id="packagesGrid"></div>
@@ -535,8 +303,27 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
     </div>
   </section>
 
+  <!-- Hardened Security & Privacy Guarantee -->
+  <section class="soft" id="security">
+    <div class="container">
+      <div class="heading">
+        <div>
+          <div class="kicker">Enterprise-Grade Protection</div>
+          <h2>Built for Security &amp; Client Privacy</h2>
+        </div>
+        <p>Zero third-party ad trackers, zero stored payment cards, strict OWASP CSP protection, and verified official airline links only.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card"><div class="trust-icon">🛡️</div><h4>Strict CSP &amp; Zero-XSS</h4><p>Hardened Content-Security-Policy blocks inline script injection, clickjacking (<code>X-Frame-Options: DENY</code>), and MIME spoofing.</p></div>
+        <div class="trust-card"><div class="trust-icon">🔒</div><h4>Zero Stored Card Data</h4><p>We never store credit card numbers or passport copies on the website — all confirmations happen directly with our licensed Tripoli desk.</p></div>
+        <div class="trust-card"><div class="trust-icon">✈️</div><h4>Verified Airline Allowlist</h4><p>Every outbound airline and fare-comparison link is strictly allowlisted over HTTPS with <code>noopener noreferrer</code> protection.</p></div>
+        <div class="trust-card"><div class="trust-icon">⚡</div><h4>Anti-Spam &amp; HSTS Preload</h4><p>Enforced 2-year HSTS encryption, honeypot bot shielding, and submission throttling keep client enquiries fast and clean.</p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- Why Hajar Tours -->
-  <section class="soft">
+  <section>
     <div class="container split">
       <div class="splitpic"></div>
       <div class="copy">
@@ -546,12 +333,12 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
         <ul class="ticks">
           <li>24+ global airlines &amp; low-cost carriers compared side-by-side</li>
           <li>AI-powered smart filtering for direct flights, visa-free trips &amp; budgets</li>
-          <li>Transparent pricing in USD with local office payment &amp; support</li>
+          <li>Live multi-currency display (USD, EUR, AED, GBP) &amp; saved shortlist</li>
           <li>Direct WhatsApp flight desk (+961 76 445 440) before &amp; during travel</li>
         </ul>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <div class="copy-actions">
           <a class="btn dark" href="#booking">Launch AI Flight Search</a>
-          <a class="btn wa-btn" href="https://wa.me/96176445440" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+          <a class="btn wa-btn" href="https://wa.me/96176445440" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
         </div>
       </div>
     </div>
@@ -562,27 +349,28 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
     <div class="container">
       <div class="heading">
         <div>
-          <div class="kicker" style="color:var(--gold-light);">Tripoli Travel Office</div>
+          <div class="kicker light">Tripoli Travel Office</div>
           <h2>Let's Plan Your Next Journey</h2>
         </div>
         <p>Visit our office on Karameh Street or message our live ticketing desk on WhatsApp for instant seat holds and custom itineraries.</p>
       </div>
       <div class="contactgrid">
         <div class="contactinfo">
-          <div class="logo" style="color:#fff">HAJAR <span>TOURS</span></div>
+          <div class="logo contact-logo">HAJAR <span>TOURS</span></div>
           <p><strong>Northland Hajar Tours for Travel &amp; Tourism</strong><br>Karameh Street, Tripoli, Lebanon</p>
           <p><strong>WhatsApp &amp; Mobile Desk</strong><br>+961 76 445 440</p>
           <p><strong>Office Landline</strong><br>06 445 490</p>
-          <p><strong>Instagram</strong><br><a href="https://instagram.com/hajartours.1" target="_blank" rel="noopener" style="color:var(--gold-light);">@hajartours.1</a></p>
+          <p><strong>Instagram</strong><br><a href="https://instagram.com/hajartours.1" target="_blank" rel="noopener noreferrer" class="ig-link">@hajartours.1</a></p>
         </div>
         <form class="contactform" id="contactForm">
-          <div class="field"><label>Your Name</label><input id="cname" required placeholder="Full name"></div>
-          <div class="field"><label>Phone / WhatsApp</label><input id="cphone" required placeholder="+961 ..."></div>
-          <div class="field"><label>Service</label><select id="cservice"><option>Flight Ticket (Multi-Airline)</option><option>Holiday Package</option><option>Hotel Reservation</option><option>Visa Assistance</option><option>Corporate / Group Travel</option></select></div>
-          <div class="field"><label>Destination</label><input id="cdestination" placeholder="e.g. Istanbul, Dubai, Rome"></div>
-          <div class="field full"><label>Trip Details &amp; Preferred Airline</label><textarea id="cdetails" placeholder="Dates, passengers, preferred airline (MEA, Turkish, Emirates...), budget..."></textarea></div>
+          <input type="text" class="hp-field" name="company_url" tabindex="-1" autocomplete="off">
+          <div class="field"><label for="cname">Your Name</label><input id="cname" maxlength="70" required placeholder="Full name"></div>
+          <div class="field"><label for="cphone">Phone / WhatsApp</label><input id="cphone" maxlength="24" required placeholder="+961 76 ..."></div>
+          <div class="field"><label for="cservice">Service</label><select id="cservice"><option>Flight Ticket (Multi-Airline)</option><option>Holiday Package</option><option>Hotel Reservation</option><option>Visa Assistance</option><option>Corporate / Group Travel</option></select></div>
+          <div class="field"><label for="cdestination">Destination</label><input id="cdestination" maxlength="70" placeholder="e.g. Istanbul, Dubai, Rome"></div>
+          <div class="field full"><label for="cdetails">Trip Details &amp; Preferred Airline</label><textarea id="cdetails" maxlength="600" placeholder="Dates, passengers, preferred airline (MEA, Turkish, Emirates...), budget..."></textarea></div>
           <div class="full">
-            <button class="btn dark" type="submit" style="width:100%;">Send Enquiry to Hajar Tours WhatsApp ↗</button>
+            <button class="btn dark w-full" type="submit">Send Enquiry to Hajar Tours WhatsApp ↗</button>
           </div>
         </form>
       </div>
@@ -592,16 +380,31 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
 
 <footer>
   <div class="foot">
-    <div><strong>HAJAR TOURS</strong><div style="margin-top:4px;font-size:11.5px;">Northland Hajar Tours for Travel &amp; Tourism &bull; Tripoli, Lebanon</div></div>
-    <div>&copy; 2026 Hajar Tours. All rights reserved.</div>
+    <div><strong>HAJAR TOURS</strong><div class="foot-sub">Northland Hajar Tours for Travel &amp; Tourism &bull; Tripoli, Lebanon</div></div>
+    <div>&copy; 2026 Hajar Tours. All rights reserved. &bull; Hardened HTTPS Portal</div>
     <div>WhatsApp: +961 76 445 440 &bull; Office: 06 445 490</div>
   </div>
 </footer>
 
 <!-- Floating AI Concierge & WhatsApp Buttons -->
 <div class="fab-stack">
-  <button class="fab-ai" onclick="toggleAiDrawer()" aria-label="Open Hajar AI Travel Concierge">✨ Ask Hajar AI</button>
-  <a class="floatwa" href="https://wa.me/96176445440" target="_blank" rel="noopener">💬 WhatsApp Office</a>
+  <button type="button" class="fab-ai" id="fabAiBtn" aria-label="Open Hajar AI Travel Concierge">✨ Ask Hajar AI</button>
+  <a class="floatwa" href="https://wa.me/96176445440" target="_blank" rel="noopener noreferrer">💬 WhatsApp Office</a>
+</div>
+
+<!-- Saved Trip Shortlist Modal -->
+<div class="modal-backdrop hidden" id="savedModal" role="dialog" aria-modal="true" aria-label="Saved Trip Shortlist">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h4>♡ Your Saved Flights &amp; Packages</h4>
+      <button type="button" class="modal-close" id="closeSavedModal" aria-label="Close">×</button>
+    </div>
+    <div class="modal-body" id="savedModalBody"></div>
+    <div class="modal-foot">
+      <button type="button" class="btn outline sm" id="clearSavedBtn">Clear All</button>
+      <button type="button" class="btn wa-btn sm" id="sendSavedWaBtn">Send Shortlist to Office WhatsApp ↗</button>
+    </div>
+  </div>
 </div>
 
 <!-- Interactive AI Travel Assistant Drawer -->
@@ -609,709 +412,19 @@ footer{background:#060d1a;color:#94a3b8;padding:30px 24px;font-size:12.5px;borde
   <div class="ai-drawer-head">
     <div>
       <h4>✨ Hajar AI Travel Concierge</h4>
-      <span style="font-size:11px;color:#cbd5e1;">Instant Airline, Visa &amp; Budget Advisor</span>
+      <span class="ai-drawer-sub">Instant Airline, Visa &amp; Budget Advisor</span>
     </div>
-    <button onclick="toggleAiDrawer(false)" aria-label="Close">×</button>
+    <button type="button" id="closeAiDrawerBtn" aria-label="Close">×</button>
   </div>
   <div class="ai-chat-body" id="aiChatBody">
-    <div class="chat-msg bot">
-      Welcome to <strong>Hajar Tours AI</strong>! Ask me anything — like <em>"Direct flights from Beirut to Istanbul under $320"</em>, <em>"Visa-free countries for Lebanese passports"</em>, or <em>"Best airline to Dubai with 30kg baggage"</em>.
-    </div>
+    <div class="chat-msg bot">Welcome to Hajar Tours AI! Ask me anything — like "Direct flights from Beirut to Istanbul under $320", "Visa-free countries for Lebanese passports", or "Baggage allowance on MEA vs Pegasus".</div>
   </div>
   <form class="ai-chat-foot" id="aiChatForm">
-    <input id="aiChatInput" placeholder="Ask about flights, airlines, visas, budget..." autocomplete="off">
+    <input id="aiChatInput" maxlength="200" placeholder="Ask about flights, airlines, visas, budget..." autocomplete="off">
     <button class="btn sm" type="submit">Send</button>
   </form>
 </div>
 
-<script>
-const WA = '96176445440';
-function openWA(text) {
-  window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
-}
-
-// ==========================================================
-// 1. GLOBAL AIRPORTS DATABASE (Beirut + 55 Worldwide Hubs)
-// ==========================================================
-const AIRPORTS = [
-  { code:'BEY', city:'Beirut', country:'Lebanon', region:'levant' },
-  { code:'IST', city:'Istanbul', country:'Türkiye', region:'tr' },
-  { code:'SAW', city:'Istanbul Sabiha', country:'Türkiye', region:'tr' },
-  { code:'AYT', city:'Antalya', country:'Türkiye', region:'tr' },
-  { code:'DXB', city:'Dubai', country:'UAE', region:'gulf' },
-  { code:'AUH', city:'Abu Dhabi', country:'UAE', region:'gulf' },
-  { code:'SHJ', city:'Sharjah', country:'UAE', region:'gulf' },
-  { code:'DOH', city:'Doha', country:'Qatar', region:'gulf' },
-  { code:'RUH', city:'Riyadh', country:'Saudi Arabia', region:'gulf' },
-  { code:'JED', city:'Jeddah', country:'Saudi Arabia', region:'gulf' },
-  { code:'DMM', city:'Dammam', country:'Saudi Arabia', region:'gulf' },
-  { code:'KWI', city:'Kuwait City', country:'Kuwait', region:'gulf' },
-  { code:'BAH', city:'Bahrain', country:'Bahrain', region:'gulf' },
-  { code:'MCT', city:'Muscat', country:'Oman', region:'gulf' },
-  { code:'AMM', city:'Amman', country:'Jordan', region:'levant' },
-  { code:'CAI', city:'Cairo', country:'Egypt', region:'africa' },
-  { code:'SSH', city:'Sharm El Sheikh', country:'Egypt', region:'africa' },
-  { code:'HRG', city:'Hurghada', country:'Egypt', region:'africa' },
-  { code:'CMN', city:'Casablanca', country:'Morocco', region:'africa' },
-  { code:'LCA', city:'Larnaca', country:'Cyprus', region:'eu' },
-  { code:'ATH', city:'Athens', country:'Greece', region:'eu' },
-  { code:'JTR', city:'Santorini', country:'Greece', region:'eu' },
-  { code:'CDG', city:'Paris Charles de Gaulle', country:'France', region:'eu' },
-  { code:'ORY', city:'Paris Orly', country:'France', region:'eu' },
-  { code:'FCO', city:'Rome Fiumicino', country:'Italy', region:'eu' },
-  { code:'MXP', city:'Milan Malpensa', country:'Italy', region:'eu' },
-  { code:'VCE', city:'Venice', country:'Italy', region:'eu' },
-  { code:'LHR', city:'London Heathrow', country:'United Kingdom', region:'eu' },
-  { code:'FRA', city:'Frankfurt', country:'Germany', region:'eu' },
-  { code:'MUC', city:'Munich', country:'Germany', region:'eu' },
-  { code:'MAD', city:'Madrid', country:'Spain', region:'eu' },
-  { code:'BCN', city:'Barcelona', country:'Spain', region:'eu' },
-  { code:'AMS', city:'Amsterdam', country:'Netherlands', region:'eu' },
-  { code:'GVA', city:'Geneva', country:'Switzerland', region:'eu' },
-  { code:'ZRH', city:'Zurich', country:'Switzerland', region:'eu' },
-  { code:'VIE', city:'Vienna', country:'Austria', region:'eu' },
-  { code:'BRU', city:'Brussels', country:'Belgium', region:'eu' },
-  { code:'TBS', city:'Tbilisi', country:'Georgia', region:'caucasus' },
-  { code:'BUS', city:'Batumi', country:'Georgia', region:'caucasus' },
-  { code:'EVN', city:'Yerevan', country:'Armenia', region:'caucasus' },
-  { code:'MLE', city:'Malé (Maldives)', country:'Maldives', region:'asia' },
-  { code:'BKK', city:'Bangkok', country:'Thailand', region:'asia' },
-  { code:'KUL', city:'Kuala Lumpur', country:'Malaysia', region:'asia' },
-  { code:'JFK', city:'New York JFK', country:'USA', region:'americas' },
-  { code:'YYZ', city:'Toronto Pearson', country:'Canada', region:'americas' },
-  { code:'YUL', city:'Montreal', country:'Canada', region:'americas' },
-  { code:'SYD', city:'Sydney', country:'Australia', region:'oceania' }
-];
-
-// ==========================================================
-// 2. 24+ REAL GLOBAL AIRLINES DIRECTORY & PORTAL CONNECTORS
-// ==========================================================
-const AIRLINES = [
-  { code:'ME', name:'Middle East Airlines (MEA)', color:'#0b6e4f', region:'me', directBEY:true, alliance:'SkyTeam', bag:'30 kg Checked', hubs:['BEY','CDG','LHR','FRA','DXB','DOH','IST','CAI','LCA','ATH','MXP','FCO','JED','RUH','KWI','AMM'], url:'https://www.mea.com.lb/' },
-  { code:'TK', name:'Turkish Airlines', color:'#c8102e', region:'tr', directBEY:true, alliance:'Star Alliance', bag:'30 kg Checked', hubs:['IST','BEY','CDG','FCO','LHR','FRA','JFK','YYZ','MLE','BKK','TBS','DXB','BCN'], url:'https://www.turkishairlines.com/' },
-  { code:'EK', name:'Emirates', color:'#d71920', region:'me', directBEY:true, alliance:'Global Partner', bag:'30 kg Checked', hubs:['DXB','BEY','LHR','CDG','MLE','BKK','SYD','JFK','FCO','MXP'], url:'https://www.emirates.com/' },
-  { code:'QR', name:'Qatar Airways', color:'#5c0632', region:'me', directBEY:true, alliance:'oneworld', bag:'30 kg Checked', hubs:['DOH','BEY','LHR','CDG','MLE','BKK','JFK','YUL','SYD','FCO','BCN'], url:'https://www.qatarairways.com/' },
-  { code:'EY', name:'Etihad Airways', color:'#9b7a38', region:'me', directBEY:true, alliance:'Global Partner', bag:'25–30 kg Checked', hubs:['AUH','BEY','LHR','CDG','MLE','BKK','JFK','FCO'], url:'https://www.etihad.com/' },
-  { code:'PC', name:'Pegasus Airlines', color:'#e6a100', region:'tr', directBEY:true, alliance:'Low-Cost', bag:'20 kg (Saver+)', hubs:['SAW','AYT','BEY','TBS','CDG','FRA','AMS','FCO','MXP','LHR'], url:'https://www.flypgs.com/en' },
-  { code:'VF', name:'AJet (AnadoluJet)', color:'#1d4ed8', region:'tr', directBEY:true, alliance:'Low-Cost', bag:'20 kg (ExtraJet)', hubs:['SAW','IST','BEY','DXB','FRA','AMS','VIE'], url:'https://ajet.com/en' },
-  { code:'FZ', name:'flydubai', color:'#0072ce', region:'me', directBEY:true, alliance:'Emirates Partner', bag:'20–30 kg Value', hubs:['DXB','BEY','MLE','TBS','EVN','IST'], url:'https://www.flydubai.com/' },
-  { code:'G9', name:'Air Arabia', color:'#d9232e', region:'me', directBEY:true, alliance:'Low-Cost', bag:'20 kg Value', hubs:['SHJ','AUH','BEY','CAI','IST','TBS','KUL'], url:'https://www.airarabia.com/' },
-  { code:'RJ', name:'Royal Jordanian', color:'#6e1d2b', region:'me', directBEY:true, alliance:'oneworld', bag:'23–30 kg Checked', hubs:['AMM','BEY','CAI','LHR','CDG','FRA','JFK','YUL','DXB','SSH'], url:'https://www.rj.com/' },
-  { code:'MS', name:'EgyptAir', color:'#003a70', region:'me', directBEY:true, alliance:'Star Alliance', bag:'23 kg x2', hubs:['CAI','SSH','HRG','BEY','DXB','CDG','LHR','FCO','JFK'], url:'https://www.egyptair.com/' },
-  { code:'AF', name:'Air France', color:'#002157', region:'eu', directBEY:true, alliance:'SkyTeam', bag:'23 kg Standard', hubs:['CDG','BEY','JFK','YUL','YYZ','FCO','BCN','AMS'], url:'https://www.airfrance.com/' },
-  { code:'LH', name:'Lufthansa', color:'#05164d', region:'eu', directBEY:true, alliance:'Star Alliance', bag:'23 kg Classic', hubs:['FRA','MUC','BEY','LHR','CDG','FCO','JFK','YYZ','ZRH'], url:'https://www.lufthansa.com/' },
-  { code:'A3', name:'Aegean Airlines', color:'#0a2c6b', region:'eu', directBEY:true, alliance:'Star Alliance', bag:'23 kg Flex', hubs:['ATH','JTR','LCA','BEY','FCO','CDG','LHR','FRA'], url:'https://en.aegeanair.com/' },
-  { code:'CY', name:'Cyprus Airways', color:'#006d77', region:'eu', directBEY:true, alliance:'Regional Direct', bag:'23 kg Basic+', hubs:['LCA','BEY','ATH','CDG','MXP','DXB'], url:'https://www.cyprusairways.com/' },
-  { code:'TO', name:'Transavia France', color:'#00a651', region:'eu', directBEY:true, alliance:'Air France-KLM', bag:'20 kg Plus', hubs:['ORY','BEY','FCO','BCN','ATH','AMS'], url:'https://www.transavia.com/' },
-  { code:'SV', name:'Saudia', color:'#006c35', region:'me', directBEY:true, alliance:'SkyTeam', bag:'23 kg x2', hubs:['RUH','JED','DMM','BEY','LHR','CDG','DXB','CAI'], url:'https://www.saudia.com/' },
-  { code:'KU', name:'Kuwait Airways', color:'#004b87', region:'me', directBEY:true, alliance:'Regional Full', bag:'23 kg x2', hubs:['KWI','BEY','DXB','LHR','CDG','BKK'], url:'https://www.kuwaitairways.com/' },
-  { code:'J9', name:'Jazeera Airways', color:'#0082ca', region:'me', directBEY:true, alliance:'Low-Cost', bag:'20–30 kg', hubs:['KWI','BEY','DXB','CAI','IST','SSH'], url:'https://www.jazeeraairways.com/' },
-  { code:'GF', name:'Gulf Air', color:'#8a6d3b', region:'me', directBEY:true, alliance:'Full Service', bag:'23–30 kg', hubs:['BAH','BEY','DXB','LHR','CDG','MLE','BKK'], url:'https://www.gulfair.com/' },
-  { code:'AZ', name:'ITA Airways', color:'#00338d', region:'eu', directBEY:false, alliance:'SkyTeam', bag:'23 kg Classic', hubs:['FCO','MXP','VCE','CDG','LHR','JFK','ATH'], url:'https://www.ita-airways.com/' },
-  { code:'BA', name:'British Airways', color:'#1c355e', region:'eu', directBEY:false, alliance:'oneworld', bag:'23 kg Standard', hubs:['LHR','CDG','FCO','JFK','YYZ','DXB','DOH','LCA'], url:'https://www.britishairways.com/' },
-  { code:'XQ', name:'SunExpress', color:'#ea580c', region:'tr', directBEY:true, alliance:'LH / TK Joint', bag:'20–25 kg', hubs:['AYT','IST','BEY','FRA','MUC','DUS'], url:'https://www.sunexpress.com/' },
-  { code:'AT', name:'Royal Air Maroc', color:'#9e1b32', region:'me', directBEY:false, alliance:'oneworld', bag:'23 kg x2', hubs:['CMN','CDG','MAD','LHR','JFK','YUL','CAI','DOH'], url:'https://www.royalairmaroc.com/' }
-];
-
-// ==========================================================
-// 3. CURATED PACKAGES DATABASE (With Visa Status for LB)
-// ==========================================================
-const PACKAGES = [
-  { id:'istanbul', title:'Istanbul, Türkiye', tag:'City & Bosphorus', visa:'Visa-Free (LB)', visaFree:true, cats:['visafree','city','budget'], price:385, nights:'4 Nights · 4★ Hotel + Flight', airlines:'MEA / Turkish / Pegasus', img:'https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=85', desc:'Direct 1h 55m flights from Beirut, Taksim & Sultanahmet boutique stays, Bosphorus dinner cruise and shopping transfers.', destCode:'IST' },
-  { id:'sharm', title:'Sharm El Sheikh, Egypt', tag:'All-Inclusive Resort', visa:'Group Visa Easy', visaFree:true, cats:['visafree','beach','budget'], price:440, nights:'5 Nights · 5★ All-Inclusive + Flight', airlines:'MEA / EgyptAir / Charter', img:'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85', desc:'Crystal-clear Red Sea coral reefs, 5-star beachfront resorts with meals & drinks included, ideal for families and couples.', destCode:'SSH' },
-  { id:'georgia', title:'Tbilisi & Batumi, Georgia', tag:'Nature & City', visa:'Visa-Free (LB)', visaFree:true, cats:['visafree','city','budget'], price:490, nights:'5 Nights · 4★ Hotel + Tours', airlines:'Pegasus / flydubai / MEA', img:'https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=85', desc:'Caucasus mountains, historic Old Tbilisi, Black Sea promenade, and effortless visa-free entry for Lebanese travelers.', destCode:'TBS' },
-  { id:'dubai', title:'Dubai, UAE', tag:'Luxury & Shopping', visa:'UAE e-Visa (We Handle)', visaFree:false, cats:['city','luxury'], price:620, nights:'4 Nights · 5★ Downtown + Flight', airlines:'Emirates / MEA / flydubai', img:'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85', desc:'Direct flights on Emirates or MEA, Burj Khalifa views, desert safari, and complete UAE tourist visa processing by Hajar Tours.', destCode:'DXB' },
-  { id:'cyprus', title:'Larnaca & Ayia Napa, Cyprus', tag:'35-Min Island Escape', visa:'Cyprus Visa (We Assist)', visaFree:false, cats:['beach','budget'], price:395, nights:'4 Nights · Beach Hotel + Direct Flight', airlines:'MEA / Cyprus Airways', img:'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85', desc:'Just 35 minutes from Beirut — turquoise Mediterranean beaches, seaside dining, and fast visa file preparation.', destCode:'LCA' },
-  { id:'italy', title:'Rome & Amalfi Coast, Italy', tag:'European Classic', visa:'Schengen Visa Assist', visaFree:false, cats:['city','luxury'], price:980, nights:'6 Nights · 4★/5★ + Flights', airlines:'MEA / Turkish / ITA Airways', img:'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85', desc:'Timeless Roman history paired with Positano cliffside views, curated rail links, and complete Schengen visa guidance.', destCode:'FCO' },
-  { id:'greece', title:'Athens & Santorini, Greece', tag:'Island Honeymoon', visa:'Schengen Visa Assist', visaFree:false, cats:['beach','luxury'], price:890, nights:'5 Nights · Caldera Stay + Direct Flight', airlines:'Aegean / MEA', img:'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=85', desc:'Iconic whitewashed sunsets in Oia, Acropolis city break, and seamless direct Aegean/MEA connections from Beirut.', destCode:'ATH' },
-  { id:'paris', title:'Paris, France', tag:'Culture & Romance', visa:'Schengen Visa Assist', visaFree:false, cats:['city','luxury'], price:940, nights:'5 Nights · Central Hotel + Direct Flight', airlines:'Air France / MEA / Transavia', img:'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85', desc:'Direct flights to Paris CDG/ORY, Champs-Élysées boutique stays, Louvre & Disneyland add-ons, and full visa file support.', destCode:'CDG' },
-  { id:'maldives', title:'Maldives Water Villas', tag:'Ultra Luxury', visa:'Visa on Arrival (Free)', visaFree:true, cats:['visafree','beach','luxury'], price:1590, nights:'5 Nights · Overwater Villa + Transfers', airlines:'Qatar Airways / Emirates / Etihad', img:'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85', desc:'World-class 5-star overwater villas via Doha or Dubai with speedboat/seaplane transfers and free 30-day visa on arrival.', destCode:'MLE' }
-];
-
-// ==========================================================
-// 4. DEFAULT DATES & AIRPORT AUTOCOMPLETE
-// ==========================================================
-(function initDates() {
-  const fmt = d => d.toISOString().split('T')[0];
-  const d1 = new Date(); d1.setDate(d1.getDate() + 14);
-  const d2 = new Date(); d2.setDate(d2.getDate() + 21);
-  document.getElementById('depart').value = fmt(d1);
-  document.getElementById('returnDate').value = fmt(d2);
-  document.getElementById('checkin').value = fmt(d1);
-  document.getElementById('checkout').value = fmt(d2);
-  document.getElementById('packageDate').value = fmt(d1);
-})();
-
-function wireAutocomplete(inputId, listId) {
-  const inp = document.getElementById(inputId);
-  const list = document.getElementById(listId);
-  function render() {
-    const q = inp.value.trim().toLowerCase();
-    const matches = AIRPORTS.filter(a =>
-      !q || a.city.toLowerCase().includes(q) || a.country.toLowerCase().includes(q) || a.code.toLowerCase().includes(q)
-    ).slice(0, 8);
-    if (!matches.length) { list.classList.add('hidden'); return; }
-    list.innerHTML = matches.map(a =>
-      `<div class="ac-item" data-val="${a.city} (${a.code})"><span><strong>${a.city}</strong>, ${a.country}</span><span class="ac-code">${a.code}</span></div>`
-    ).join('');
-    list.classList.remove('hidden');
-  }
-  inp.addEventListener('focus', render);
-  inp.addEventListener('input', render);
-  list.addEventListener('mousedown', e => {
-    const item = e.target.closest('.ac-item');
-    if (item) { inp.value = item.dataset.val; list.classList.add('hidden'); }
-  });
-  document.addEventListener('click', e => {
-    if (!inp.contains(e.target) && !list.contains(e.target)) list.classList.add('hidden');
-  });
-}
-wireAutocomplete('from', 'fromAc');
-wireAutocomplete('to', 'toAc');
-
-document.getElementById('swapAirports').addEventListener('click', () => {
-  const f = document.getElementById('from'), t = document.getElementById('to');
-  const tmp = f.value; f.value = t.value; t.value = tmp;
-});
-
-document.querySelectorAll('input[name="tripType"]').forEach(r => {
-  r.addEventListener('change', () => {
-    document.getElementById('returnWrap').classList.toggle('hidden', r.value === 'oneway' && r.checked);
-  });
-});
-
-// Tabs
-const tabs = [...document.querySelectorAll('.tab')];
-const forms = [...document.querySelectorAll('.bookingform')];
-tabs.forEach(t => t.addEventListener('click', () => {
-  tabs.forEach(x => x.classList.toggle('active', x === t));
-  forms.forEach(f => f.classList.toggle('hidden', f.id !== t.dataset.tab + 'Form'));
-  if (t.dataset.tab !== 'flight') document.getElementById('flightResultsArea').classList.add('hidden');
-}));
-
-// ==========================================================
-// 5. AI MULTI-AIRLINE FLIGHT ENGINE & SMART FILTERING
-// ==========================================================
-let currentFlights = [];
-let flightFilterState = { sort:'ai', stops:'any', maxPrice:1800, airlines:new Set(), preferredAirlines:[] };
-let lastSearchMeta = { fromCode:'BEY', toCode:'IST', fromLabel:'Beirut (BEY)', toLabel:'Istanbul (IST)', depart:'', ret:'', pax:'1', cabin:'Economy', tripType:'round' };
-
-function extractAirport(val) {
-  const m = (val || '').match(/\(([A-Z]{3})\)/i);
-  if (m) {
-    const found = AIRPORTS.find(a => a.code === m[1].toUpperCase());
-    if (found) return found;
-  }
-  const q = (val || '').trim().toLowerCase();
-  const byMatch = AIRPORTS.find(a => a.code.toLowerCase() === q || a.city.toLowerCase().includes(q) || a.country.toLowerCase().includes(q));
-  return byMatch || { code: (q.slice(0,3) || 'DST').toUpperCase(), city: val || 'Destination', country: '', region: 'eu' };
-}
-
-function generateMultiAirlineFlights(fromAp, toAp, cabin, tripType, preferredAirlines = []) {
-  const regionBase = {
-    levant: { dur:55, price:185 },
-    tr: { dur:115, price:245 },
-    africa: { dur:95, price:265 },
-    gulf: { dur:205, price:340 },
-    caucasus: { dur:155, price:310 },
-    eu: { dur:240, price:420 },
-    asia: { dur:490, price:720 },
-    americas: { dur:760, price:940 },
-    oceania: { dur:1020, price:1280 }
-  };
-  const cfg = regionBase[toAp.region] || { dur:240, price:420 };
-  const cabinMult = cabin === 'Business' ? 2.45 : (cabin === 'Premium Economy' ? 1.48 : 1.0);
-  const tripMult = tripType === 'oneway' ? 0.62 : 1.0;
-
-  // Score airlines by real hub & corridor relevance
-  const scored = AIRLINES.map(a => {
-    const servesFrom = a.hubs.includes(fromAp.code) || (fromAp.code === 'BEY' && a.directBEY);
-    const servesTo = a.hubs.includes(toAp.code);
-    let rel = 0;
-    if (servesFrom && servesTo) rel += 40;
-    else if (servesTo) rel += 24;
-    else if (servesFrom) rel += 16;
-    if (preferredAirlines.includes(a.code)) rel += 50;
-    return { airline: a, servesFrom, servesTo, rel };
-  }).sort((x, y) => y.rel - x.rel).slice(0, 9);
-
-  const depSlots = ['06:40','08:15','10:30','13:20','15:45','18:10','20:35','22:50','01:15'];
-  return scored.map((entry, idx) => {
-    const a = entry.airline;
-    const isDirect = (entry.servesFrom && entry.servesTo && cfg.dur <= 300) || (toAp.code === 'LCA' && a.code === 'CY') || (toAp.code === 'IST' && ['ME','TK'].includes(a.code));
-    const stops = isDirect ? 0 : 1;
-    const stopHub = stops === 0 ? null : (a.hubs[0] !== fromAp.code && a.hubs[0] !== toAp.code ? a.hubs[0] : (a.hubs[1] || 'IST'));
-    const extraMins = stops === 0 ? (idx % 3) * 10 : 115 + (idx % 4) * 35;
-    const totalMins = cfg.dur + extraMins;
-    const isLowCost = a.alliance === 'Low-Cost';
-    const priceJitter = (isLowCost ? 0.82 : (['EK','QR','AF','LH'].includes(a.code) ? 1.16 : 1.0)) * (0.94 + (idx % 5) * 0.045);
-    const price = Math.round((cfg.price * priceJitter * cabinMult * tripMult) / 5) * 5;
-    const depTime = depSlots[idx % depSlots.length];
-    const [dh, dm] = depTime.split(':').map(Number);
-    const arrTotal = (dh * 60 + dm + totalMins) % 1440;
-    const arrTime = String(Math.floor(arrTotal / 60)).padStart(2,'0') + ':' + String(arrTotal % 60).padStart(2,'0');
-    const nextDay = (dh * 60 + dm + totalMins) >= 1440 ? '+1' : '';
-
-    // AI Value Score (higher = better balance of price, directness, baggage & carrier preference)
-    let aiScore = 100 - (price / (cfg.price * cabinMult * tripMult)) * 26 - (stops * 14) - (totalMins / 90) * 3 + (isLowCost ? -4 : 6);
-    if (preferredAirlines.includes(a.code)) aiScore += 25;
-    aiScore = Math.max(68, Math.min(99, Math.round(aiScore)));
-
-    return {
-      id: `${a.code}${200 + idx * 37}`,
-      airline: a,
-      from: fromAp.code,
-      to: toAp.code,
-      depTime,
-      arrTime,
-      nextDay,
-      depHour: dh,
-      durationMins: totalMins,
-      durationText: `${Math.floor(totalMins / 60)}h ${totalMins % 60}m`,
-      stops,
-      stopHub,
-      price,
-      cabin,
-      aiScore
-    };
-  });
-}
-
-function runFlightSearch(opts = {}) {
-  const fromAp = extractAirport(document.getElementById('from').value);
-  const toAp = extractAirport(document.getElementById('to').value);
-  const depart = document.getElementById('depart').value;
-  const ret = document.getElementById('returnDate').value;
-  const pax = document.getElementById('pax').value;
-  const cabin = document.getElementById('cabin').value;
-  const tripType = document.querySelector('input[name="tripType"]:checked').value;
-
-  lastSearchMeta = {
-    fromCode: fromAp.code, toCode: toAp.code,
-    fromLabel: `${fromAp.city} (${fromAp.code})`, toLabel: `${toAp.city} (${toAp.code})`,
-    depart, ret, pax, cabin, tripType
-  };
-
-  currentFlights = generateMultiAirlineFlights(fromAp, toAp, cabin, tripType, opts.preferredAirlines || []);
-  const maxFound = Math.max(...currentFlights.map(f => f.price), 800);
-  const slider = document.getElementById('maxPriceSlider');
-  slider.max = Math.ceil((maxFound + 250) / 50) * 50;
-  flightFilterState.maxPrice = opts.maxPrice ? Math.min(Number(slider.max), Math.max(150, opts.maxPrice)) : Number(slider.max);
-  slider.value = flightFilterState.maxPrice;
-  document.getElementById('maxPriceLabel').textContent = '$' + flightFilterState.maxPrice.toLocaleString();
-
-  flightFilterState.stops = opts.stops ?? 'any';
-  flightFilterState.sort = opts.sort ?? 'ai';
-  flightFilterState.airlines = new Set(opts.preferredAirlines || []);
-
-  // Sync pill states
-  document.querySelectorAll('[data-sort]').forEach(b => b.classList.toggle('active', b.dataset.sort === flightFilterState.sort));
-  document.querySelectorAll('[data-stops]').forEach(b => b.classList.toggle('active', b.dataset.stops === String(flightFilterState.stops)));
-
-  // Build real live-fare external links (Google Flights & Skyscanner)
-  const gQuery = `Flights from ${fromAp.code} to ${toAp.code} on ${depart}` + (tripType === 'round' && ret ? ` through ${ret}` : '');
-  document.getElementById('gFlightsLiveLink').href = 'https://www.google.com/travel/flights?q=' + encodeURIComponent(gQuery);
-  const skyDep = (depart || '').replace(/-/g,'').slice(2);
-  const skyRet = tripType === 'round' && ret ? '/' + ret.replace(/-/g,'').slice(2) : '';
-  document.getElementById('skyscannerLiveLink').href = `https://www.skyscanner.net/transport/flights/${fromAp.code.toLowerCase()}/${toAp.code.toLowerCase()}/${skyDep}${skyRet}/`;
-
-  renderAirlineFilterChips();
-  renderFlightResults(opts.aiNote);
-
-  const area = document.getElementById('flightResultsArea');
-  area.classList.remove('hidden');
-  area.scrollIntoView({ behavior:'smooth', block:'start' });
-}
-
-function renderAirlineFilterChips() {
-  const box = document.getElementById('airlineFilterChips');
-  const uniq = [];
-  const seen = new Set();
-  currentFlights.forEach(f => {
-    if (!seen.has(f.airline.code)) { seen.add(f.airline.code); uniq.push(f.airline); }
-  });
-  box.innerHTML = `<span style="font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;margin-right:4px;">Airlines:</span>` +
-    `<button type="button" class="fpill ${flightFilterState.airlines.size === 0 ? 'active' : ''}" data-af="ALL">All (${uniq.length})</button>` +
-    uniq.map(a =>
-      `<button type="button" class="fpill ${flightFilterState.airlines.has(a.code) ? 'active' : ''}" data-af="${a.code}">${a.name} (${a.code})</button>`
-    ).join('');
-
-  box.querySelectorAll('[data-af]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const code = btn.dataset.af;
-      if (code === 'ALL') flightFilterState.airlines.clear();
-      else if (flightFilterState.airlines.has(code)) flightFilterState.airlines.delete(code);
-      else flightFilterState.airlines.add(code);
-      renderAirlineFilterChips();
-      renderFlightResults();
-    });
-  });
-}
-
-function renderFlightResults(customAiNote = '') {
-  let list = currentFlights.filter(f => {
-    if (flightFilterState.stops !== 'any' && f.stops !== Number(flightFilterState.stops)) return false;
-    if (f.price > flightFilterState.maxPrice) return false;
-    if (flightFilterState.airlines.size > 0 && !flightFilterState.airlines.has(f.airline.code)) return false;
-    return true;
-  });
-
-  if (flightFilterState.sort === 'price') list.sort((a,b) => a.price - b.price);
-  else if (flightFilterState.sort === 'duration') list.sort((a,b) => a.durationMins - b.durationMins);
-  else if (flightFilterState.sort === 'depart') list.sort((a,b) => a.depHour - b.depHour);
-  else list.sort((a,b) => b.aiScore - a.aiScore);
-
-  const cheapest = list.length ? list.reduce((m,f) => f.price < m.price ? f : m, list[0]) : null;
-  const fastest = list.length ? list.reduce((m,f) => f.durationMins < m.durationMins ? f : m, list[0]) : null;
-  const aiBest = list.length ? list.reduce((m,f) => f.aiScore > m.aiScore ? f : m, list[0]) : null;
-
-  const summary = document.getElementById('aiSummaryText');
-  if (!list.length) {
-    summary.innerHTML = `No flights match your strict filter ceiling (<strong>$${flightFilterState.maxPrice}</strong>). Raise the price slider or switch Stops to <strong>Any</strong> to unlock all ${currentFlights.length} airline options.`;
-  } else {
-    const directCnt = list.filter(f => f.stops === 0).length;
-    summary.innerHTML = (customAiNote ? `<strong>${customAiNote}</strong> — ` : '') +
-      `Found <strong>${list.length} airline options</strong> (${directCnt} direct) from <strong>${lastSearchMeta.fromLabel}</strong> to <strong>${lastSearchMeta.toLabel}</strong>. ` +
-      `AI Top Pick: <strong>${aiBest.airline.name}</strong> ($${aiBest.price}, ${aiBest.durationText}) &bull; Cheapest from <strong>$${cheapest.price}</strong>.`;
-  }
-
-  const container = document.getElementById('flightList');
-  if (!list.length) {
-    container.innerHTML = `<div style="padding:28px;text-align:center;color:var(--muted);border:1px solid var(--line);border-radius:12px;">No flights match the current filters. <button class="btn sm" style="margin-left:10px;" onclick="resetFlightFilters()">Reset Filters</button></div>`;
-    return;
-  }
-
-  container.innerHTML = list.map((f, idx) => {
-    const isAiTop = aiBest && f.id === aiBest.id;
-    const badges = [];
-    if (isAiTop) badges.push(`<span class="fc-badge gold">✨ AI Top Pick · ${f.aiScore}% Match</span>`);
-    if (cheapest && f.id === cheapest.id) badges.push(`<span class="fc-badge green">💰 Cheapest</span>`);
-    if (fastest && f.id === fastest.id) badges.push(`<span class="fc-badge blue">⚡ Fastest</span>`);
-    const waText = `Hello Hajar Tours! Please confirm live availability & office fare for:\nAirline: ${f.airline.name} (${f.id})\nRoute: ${lastSearchMeta.fromLabel} -> ${lastSearchMeta.toLabel}\nTrip: ${lastSearchMeta.tripType === 'round' ? 'Round Trip' : 'One Way'}\nDeparture: ${lastSearchMeta.depart} (${f.depTime})${lastSearchMeta.tripType === 'round' && lastSearchMeta.ret ? '\nReturn: ' + lastSearchMeta.ret : ''}\nCabin: ${f.cabin} | Passengers: ${lastSearchMeta.pax}\nEst. Price Shown: $${f.price}`;
-
-    return `
-      <div class="flight-card ${isAiTop ? 'ai-top' : ''}">
-        <div>
-          <div class="fc-badge-row">${badges.join('')}</div>
-          <div class="airline-logo-box">
-            <div class="airline-iata" style="background:${f.airline.color}">${f.airline.code}</div>
-            <div>
-              <div class="airline-name">${f.airline.name}</div>
-              <div class="airline-meta">${f.id} &bull; ${f.airline.alliance}</div>
-            </div>
-          </div>
-        </div>
-        <div class="route-line">
-          <div><div class="time-big">${f.depTime}</div><div class="airport-sm">${f.from}</div></div>
-          <div class="dur-mid">
-            <div class="dur-txt">${f.durationText}</div>
-            <div class="dur-line"></div>
-            <div class="stops-txt ${f.stops === 0 ? 'direct' : 'stop'}">${f.stops === 0 ? 'Direct Non-Stop' : '1 Stop via ' + f.stopHub}</div>
-          </div>
-          <div><div class="time-big">${f.arrTime}<sup style="font-size:10px;color:var(--gold-dark)">${f.nextDay}</sup></div><div class="airport-sm">${f.to}</div></div>
-        </div>
-        <div class="bag-col">
-          <div><strong>${f.cabin}</strong></div>
-          <div>🧳 ${f.airline.bag}</div>
-          <div>⚡ Free Hajar seat hold check</div>
-        </div>
-        <div class="price-col">
-          <div><span class="price-val">$${f.price}</span> <span class="price-sub">est. / pax</span></div>
-          <div class="price-actions">
-            <a class="btn outline sm" href="${f.airline.url}" target="_blank" rel="noopener">Airline Portal ↗</a>
-            <button type="button" class="btn sm" onclick='openWA(${JSON.stringify(waText)})'>Book with Office</button>
-          </div>
-        </div>
-      </div>`;
-  }).join('');
-}
-
-function resetFlightFilters() {
-  flightFilterState.stops = 'any';
-  flightFilterState.sort = 'ai';
-  flightFilterState.airlines.clear();
-  const slider = document.getElementById('maxPriceSlider');
-  flightFilterState.maxPrice = Number(slider.max);
-  slider.value = slider.max;
-  document.getElementById('maxPriceLabel').textContent = '$' + flightFilterState.maxPrice.toLocaleString();
-  document.querySelectorAll('[data-sort]').forEach(b => b.classList.toggle('active', b.dataset.sort === 'ai'));
-  document.querySelectorAll('[data-stops]').forEach(b => b.classList.toggle('active', b.dataset.stops === 'any'));
-  renderAirlineFilterChips();
-  renderFlightResults();
-}
-
-// Wire filter controls
-document.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => {
-  flightFilterState.sort = b.dataset.sort;
-  document.querySelectorAll('[data-sort]').forEach(x => x.classList.toggle('active', x === b));
-  renderFlightResults();
-}));
-document.querySelectorAll('[data-stops]').forEach(b => b.addEventListener('click', () => {
-  flightFilterState.stops = b.dataset.stops;
-  document.querySelectorAll('[data-stops]').forEach(x => x.classList.toggle('active', x === b));
-  renderFlightResults();
-}));
-document.getElementById('maxPriceSlider').addEventListener('input', e => {
-  flightFilterState.maxPrice = Number(e.target.value);
-  document.getElementById('maxPriceLabel').textContent = '$' + flightFilterState.maxPrice.toLocaleString();
-  renderFlightResults();
-});
-
-document.getElementById('flightForm').addEventListener('submit', e => {
-  e.preventDefault();
-  runFlightSearch();
-});
-
-document.getElementById('sendAllSearchWa').addEventListener('click', () => {
-  openWA(`Hello Hajar Tours! Please check live airline seats & best office rate:\nFrom: ${lastSearchMeta.fromLabel}\nTo: ${lastSearchMeta.toLabel}\nTrip: ${lastSearchMeta.tripType}\nDeparture: ${lastSearchMeta.depart}\nReturn: ${lastSearchMeta.ret || 'One Way'}\nCabin: ${lastSearchMeta.cabin} | Passengers: ${lastSearchMeta.pax}\nMax Budget: $${flightFilterState.maxPrice}`);
-});
-
-// ==========================================================
-// 6. AI NATURAL-LANGUAGE INTENT & FILTER PARSER
-// ==========================================================
-function parseAndApplyAiQuery(rawQuery) {
-  const q = (rawQuery || '').trim();
-  const ql = q.toLowerCase();
-  if (!q) return 'Tell me a destination, budget, or airline and I will filter the best options for you!';
-
-  // 1. Detect Budget
-  const budgetMatch = ql.match(/(?:under|below|max|budget|less than|\$|usd)\s*\$?\s*(\d{3,4})/i);
-  const maxBudget = budgetMatch ? parseInt(budgetMatch[1], 10) : null;
-
-  // 2. Detect Direct / Stops
-  const wantDirect = /\b(direct|nonstop|non-stop|no stop)\b/.test(ql);
-  const wantCheap = /\b(cheap|cheapest|budget|lowest|affordable|economical)\b/.test(ql);
-  const wantFast = /\b(fast|fastest|quickest|shortest)\b/.test(ql);
-  const wantLuxury = /\b(luxury|honeymoon|5 star|5-star|business|first class|vip)\b/.test(ql);
-  const wantVisaFree = /\b(visa[\s-]?free|no visa|without visa)\b/.test(ql);
-  const wantBeach = /\b(beach|sea|resort|island|summer|sharm|maldives|cyprus)\b/.test(ql);
-
-  // 3. Detect Airlines Mentioned
-  const matchedAirlines = AIRLINES.filter(a =>
-    ql.includes(a.name.toLowerCase()) ||
-    ql.includes(a.name.split(' ')[0].toLowerCase()) ||
-    new RegExp('\\b' + a.code.toLowerCase() + '\\b').test(ql) ||
-    (a.code === 'ME' && /\bmea\b/.test(ql)) ||
-    (a.code === 'TK' && /turkish/.test(ql)) ||
-    (a.code === 'PC' && /pegasus/.test(ql))
-  ).map(a => a.code);
-
-  // 4. Detect Destination Airport
-  let matchedDest = null;
-  for (const ap of AIRPORTS) {
-    if (ap.code === 'BEY') continue;
-    if (ql.includes(ap.city.toLowerCase()) || ql.includes(ap.country.toLowerCase()) || new RegExp('\\b' + ap.code.toLowerCase() + '\\b').test(ql)) {
-      matchedDest = ap;
-      break;
-    }
-  }
-
-  // If visa-free / honeymoon / package intent without specific airport -> filter Packages & scroll there!
-  if (!matchedDest && (wantVisaFree || wantBeach || wantLuxury || /\b(package|holiday|escape|trip|family)\b/.test(ql))) {
-    const cat = wantVisaFree ? 'visafree' : (wantBeach ? 'beach' : (wantLuxury ? 'luxury' : (wantCheap || (maxBudget && maxBudget <= 550) ? 'budget' : 'all')));
-    renderPackages(cat, maxBudget);
-    document.querySelectorAll('#pkgFilterTabs .fpill').forEach(b => b.classList.toggle('active', b.dataset.pkg === cat));
-    document.getElementById('packages').scrollIntoView({ behavior:'smooth' });
-    const count = document.querySelectorAll('#packagesGrid .card').length;
-    return `Filtered <strong>${count} tailored Hajar Tours packages</strong> (${cat.toUpperCase()}${maxBudget ? ', under $' + maxBudget : ''}). Top picks include Istanbul, Sharm El Sheikh & Tbilisi (Visa-Free for Lebanese passports)!`;
-  }
-
-  // Otherwise run AI Multi-Airline Flight Search!
-  document.querySelector('[data-tab="flight"]').click();
-  if (matchedDest) document.getElementById('to').value = `${matchedDest.city} (${matchedDest.code})`;
-  if (wantLuxury && /business/.test(ql)) document.getElementById('cabin').value = 'Business';
-
-  const noteParts = [];
-  if (matchedDest) noteParts.push(`Route: BEY → ${matchedDest.city}`);
-  if (wantDirect) noteParts.push('Direct Only');
-  if (maxBudget) noteParts.push(`Under $${maxBudget}`);
-  if (matchedAirlines.length) noteParts.push(`Airlines: ${matchedAirlines.join(', ')}`);
-
-  runFlightSearch({
-    stops: wantDirect ? 0 : 'any',
-    sort: wantCheap ? 'price' : (wantFast ? 'duration' : 'ai'),
-    maxPrice: maxBudget,
-    preferredAirlines: matchedAirlines,
-    aiNote: noteParts.length ? `AI Applied Filters (${noteParts.join(' • ')})` : 'AI Smart Route Comparison'
-  });
-
-  return `Launched AI flight search to <strong>${matchedDest ? matchedDest.city + ' (' + matchedDest.code + ')' : document.getElementById('to').value}</strong>${wantDirect ? ' (Direct Only)' : ''}${maxBudget ? ' under $' + maxBudget : ''}${matchedAirlines.length ? ' featuring ' + matchedAirlines.join(', ') : ''}. Compare live airlines above or tap <strong>Book with Office</strong>!`;
-}
-
-document.getElementById('aiHeroForm').addEventListener('submit', e => {
-  e.preventDefault();
-  parseAndApplyAiQuery(document.getElementById('aiHeroQuery').value);
-});
-document.querySelectorAll('.ai-chip').forEach(c => c.addEventListener('click', () => {
-  document.getElementById('aiHeroQuery').value = c.dataset.ai;
-  parseAndApplyAiQuery(c.dataset.ai);
-}));
-
-// ==========================================================
-// 7. GLOBAL AIRLINES NETWORK RENDERER
-// ==========================================================
-function renderAirlinesDirectory(region = 'all', query = '') {
-  const ql = (query || '').trim().toLowerCase();
-  const filtered = AIRLINES.filter(a => {
-    const regOk = region === 'all' || (region === 'bey' ? a.directBEY : a.region === region);
-    const qOk = !ql || a.name.toLowerCase().includes(ql) || a.code.toLowerCase().includes(ql) || a.alliance.toLowerCase().includes(ql);
-    return regOk && qOk;
-  });
-  document.getElementById('airlinesGrid').innerHTML = filtered.map(a => `
-    <div class="airline-card">
-      <div class="ac-top">
-        <div class="airline-iata" style="background:${a.color};width:40px;height:40px;font-size:13px;">${a.code}</div>
-        <div class="ac-info">
-          <h4>${a.name}</h4>
-          <span>${a.alliance} &bull; ${a.bag}</span>
-        </div>
-      </div>
-      <div class="ac-tags">
-        ${a.directBEY ? '<span class="ac-tag bey">Direct from BEY</span>' : '<span class="ac-tag">Connecting Hub</span>'}
-        <span class="ac-tag">Hub: ${a.hubs[0]}</span>
-      </div>
-      <div class="ac-foot">
-        <button type="button" onclick="searchSpecificAirline('${a.code}','${a.hubs[0] === 'BEY' ? (a.hubs[1] || 'IST') : a.hubs[0]}')">Compare Fares →</button>
-        <a href="${a.url}" target="_blank" rel="noopener">Official Site ↗</a>
-      </div>
-    </div>`).join('');
-}
-
-function searchSpecificAirline(airlineCode, defaultHub) {
-  const ap = AIRPORTS.find(x => x.code === defaultHub) || AIRPORTS[1];
-  document.querySelector('[data-tab="flight"]').click();
-  document.getElementById('from').value = 'Beirut (BEY)';
-  document.getElementById('to').value = `${ap.city} (${ap.code})`;
-  runFlightSearch({ preferredAirlines: [airlineCode], aiNote: `Filtered for ${airlineCode} flights` });
-}
-
-let activeAirlineRegion = 'all';
-document.querySelectorAll('#airlineRegionTabs .fpill').forEach(b => b.addEventListener('click', () => {
-  activeAirlineRegion = b.dataset.region;
-  document.querySelectorAll('#airlineRegionTabs .fpill').forEach(x => x.classList.toggle('active', x === b));
-  renderAirlinesDirectory(activeAirlineRegion, document.getElementById('airlineSearchInput').value);
-}));
-document.getElementById('airlineSearchInput').addEventListener('input', e => {
-  renderAirlinesDirectory(activeAirlineRegion, e.target.value);
-});
-renderAirlinesDirectory();
-
-// ==========================================================
-// 8. PACKAGES AI FILTER RENDERER
-// ==========================================================
-function renderPackages(cat = 'all', maxBudget = null) {
-  const list = PACKAGES.filter(p => {
-    const catOk = cat === 'all' || p.cats.includes(cat);
-    const budOk = !maxBudget || p.price <= maxBudget;
-    return catOk && budOk;
-  });
-  document.getElementById('pkgCountLabel').textContent = `Showing ${list.length} of ${PACKAGES.length} curated packages`;
-  document.getElementById('packagesGrid').innerHTML = list.map(p => `
-    <article class="card">
-      <div class="photo" style="background-image:url('${p.img}')">
-        <span class="tag">${p.tag}</span>
-        <span class="visa-tag ${p.visaFree ? '' : 'req'}">${p.visa}</span>
-      </div>
-      <div class="cardbody">
-        <h3>${p.title}</h3>
-        <div class="card-airlines">✈️ ${p.airlines} &bull; ${p.nights}</div>
-        <p>${p.desc}</p>
-        <div class="cardbottom">
-          <div class="pkg-price">From <strong>$${p.price}</strong> <span style="color:var(--muted);font-size:11px;">/ person</span></div>
-          <div style="display:flex;gap:10px;">
-            <button type="button" class="link" onclick="quickPackageFlights('${p.destCode}')">Flights</button>
-            <button type="button" class="btn sm" onclick="enquirePackage('${p.title}', ${p.price})">Enquire →</button>
-          </div>
-        </div>
-      </div>
-    </article>`).join('');
-}
-
-function quickPackageFlights(destCode) {
-  const ap = AIRPORTS.find(a => a.code === destCode);
-  document.querySelector('[data-tab="flight"]').click();
-  if (ap) document.getElementById('to').value = `${ap.city} (${ap.code})`;
-  runFlightSearch({ aiNote: `Flights for ${ap ? ap.city : destCode} package` });
-}
-
-function enquirePackage(title, price) {
-  openWA(`Hello Hajar Tours! I would like current dates & availability for the ${title} package (starting from $${price}/person).`);
-}
-
-document.querySelectorAll('#pkgFilterTabs .fpill').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('#pkgFilterTabs .fpill').forEach(x => x.classList.toggle('active', x === b));
-  renderPackages(b.dataset.pkg);
-}));
-renderPackages();
-
-// ==========================================================
-// 9. OTHER FORMS (Hotel, Package, Visa, Contact)
-// ==========================================================
-document.getElementById('hotelForm').addEventListener('submit', e => {
-  e.preventDefault();
-  openWA(`Hello Hajar Tours, please quote hotel options:\nDestination: ${document.getElementById('hotelCity').value}\nCheck-in: ${document.getElementById('checkin').value}\nCheck-out: ${document.getElementById('checkout').value}\nRooms/Guests: ${document.getElementById('guests').value}`);
-});
-document.getElementById('packageForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const dest = document.getElementById('packageDest').value;
-  const bud = document.getElementById('budget').value;
-  openWA(`Hello Hajar Tours, please suggest holiday packages:\nDestination/Vibe: ${dest}\nDeparture: ${document.getElementById('packageDate').value || 'Flexible'}\nTravelers: ${document.getElementById('packagePax').value}\nBudget: ${bud || 'Flexible'}`);
-});
-document.getElementById('visaForm').addEventListener('submit', e => {
-  e.preventDefault();
-  openWA(`Hello Hajar Tours, I need visa guidance:\nDestination: ${document.getElementById('visaCountry').value}\nNationality: ${document.getElementById('nationality').value}\nPurpose: ${document.getElementById('purpose').value}\nTravel Date: ${document.getElementById('visaDate').value || 'Flexible'}`);
-});
-document.getElementById('contactForm').addEventListener('submit', e => {
-  e.preventDefault();
-  openWA(`Hello Hajar Tours, new office enquiry:\nName: ${document.getElementById('cname').value}\nPhone: ${document.getElementById('cphone').value}\nService: ${document.getElementById('cservice').value}\nDestination: ${document.getElementById('cdestination').value}\nDetails: ${document.getElementById('cdetails').value}`);
-});
-
-// ==========================================================
-// 10. INTERACTIVE AI CONCIERGE DRAWER
-// ==========================================================
-function toggleAiDrawer(forceState) {
-  const d = document.getElementById('aiDrawer');
-  const open = typeof forceState === 'boolean' ? forceState : d.classList.contains('hidden');
-  d.classList.toggle('hidden', !open);
-  if (open) document.getElementById('aiChatInput').focus();
-}
-
-function appendChat(role, html) {
-  const body = document.getElementById('aiChatBody');
-  const div = document.createElement('div');
-  div.className = 'chat-msg ' + role;
-  div.innerHTML = html;
-  body.appendChild(div);
-  body.scrollTop = body.scrollHeight;
-}
-
-document.getElementById('aiChatForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const inp = document.getElementById('aiChatInput');
-  const q = inp.value.trim();
-  if (!q) return;
-  appendChat('user', q.replace(/</g,'&lt;'));
-  inp.value = '';
-  const ql = q.toLowerCase();
-  let reply = '';
-  if (/visa[\s-]?free|no visa/.test(ql)) {
-    reply = 'Top <strong>Visa-Free / Easy-Entry</strong> escapes for Lebanese passports:<br>• <strong>Istanbul &amp; Antalya</strong> (Direct 1h 55m on MEA/Turkish/Pegasus)<br>• <strong>Tbilisi &amp; Batumi, Georgia</strong> (Visa-Free)<br>• <strong>Jordan (Amman / Petra)</strong> (Direct on MEA/RJ)<br>• <strong>Maldives</strong> (Free 30-day Visa on Arrival via Doha/Dubai)<br>• <strong>Sharm El Sheikh</strong> (Easy group visa).<br>I also filtered our Packages section for you!';
-    renderPackages('visafree');
-  } else if (/schengen|europe visa|italy visa|france visa/.test(ql)) {
-    reply = 'For a <strong>Schengen Visa</strong> (Italy, France, Greece, Germany, Spain), Hajar Tours prepares your complete file: confirmed flight itinerary, hotel reservation, travel medical insurance, and appointment booking. <br><br><a href="https://wa.me/96176445440?text=Hello%20Hajar%20Tours%2C%20I%20need%20Schengen%20visa%20assistance" target="_blank" style="color:#9d7b41;font-weight:700;">Start Schengen File on WhatsApp ↗</a>';
-  } else if (/baggage|luggage|kg/.test(ql)) {
-    reply = '<strong>Standard Checked Baggage from Beirut (BEY):</strong><br>• <strong>MEA / Turkish / Emirates / Qatar:</strong> 30 kg Economy<br>• <strong>Air France / Lufthansa / Aegean:</strong> 23 kg Economy<br>• <strong>Pegasus / AJet / flydubai / Air Arabia:</strong> 20 kg Value fare (upgradeable to 30 kg).';
-  } else {
-    reply = parseAndApplyAiQuery(q);
-  }
-  setTimeout(() => appendChat('bot', reply), 180);
-});
-
-// Mobile Menu
-const menuBtn = document.getElementById('menuBtn');
-const navLinks = document.getElementById('navLinks');
-menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
-</script>
+<script src="app.js" defer></script>
 </body>
 </html>
