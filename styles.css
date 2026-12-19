@@ -29,7 +29,6 @@ h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
 .topbar{background:#070f1d;color:#cbd5e1;padding:9px 5%;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.35px;border-bottom:1px solid rgba(201,166,107,0.18);gap:12px;flex-wrap:wrap}
 .topbar-right{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .topbar-badge{color:var(--gold-light);font-weight:600}
-.sec-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(16,152,86,0.18);color:#6ee7b7;border:1px solid rgba(16,152,86,0.4);padding:2px 9px;border-radius:999px;font-size:11px;font-weight:700}
 .top-select{background:#112240;color:#fff;border:1px solid rgba(201,166,107,0.35);border-radius:6px;padding:3px 8px;font-size:11.5px;font-weight:700;cursor:pointer}
 .lang-btn{background:rgba(201,166,107,0.16);color:var(--gold-light);border:1px solid rgba(201,166,107,0.4);border-radius:6px;padding:3px 9px;font-size:11.5px;font-weight:700;cursor:pointer}
 .lang-btn:hover{background:rgba(201,166,107,0.28)}
